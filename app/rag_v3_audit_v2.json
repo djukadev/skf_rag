@@ -1,0 +1,1486 @@
+{
+  "based_on": "rag_v3_eval.json",
+  "llm_was_rerun": false,
+  "excerpts_reconstructed_from": "poslovna_dokumentacija_v2 (current active points)",
+  "caveat": "Reconstruction is only exact if Qdrant payloads and rag_v3.py have not changed since original run.",
+  "counts": {
+    "OTHER_SOURCES_SELECTED_REVIEW_SEMANTICS": 3,
+    "REFERENCE_ONLY_IN_NEIGHBOR_WINDOW": 2,
+    "REFERENCE_PAGE_SELECTED_TEXT_NOT_FOUND": 1,
+    "REFERENCE_TEXT_IN_MODEL_CONTEXT": 8
+  },
+  "results": [
+    {
+      "test_id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 28,
+      "reference_answer": "C3 Bearing internal clearance greater than Normal (CN)",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 133 (exact, chunk 484)",
+        "[S2] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 59 (exact, chunk 235)",
+        "[S3] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 155 (exact, chunk 594)",
+        "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 7 (dense, chunk 17)"
+      ],
+      "reference_source_ids": [],
+      "reference_in_selected_sources": false,
+      "retrieval_seconds": 0.215,
+      "input_tokens": 1417,
+      "output_tokens": 55,
+      "load_seconds": 2.566,
+      "prompt_seconds": 32.329,
+      "generation_seconds": 4.845,
+      "total_seconds": 39.97,
+      "answer": "The C3 suffix in an SKF bearing designation indicates a radial internal clearance greater than normal (C0). This applies to single row cylindrical bearings and full complement cylindrical roller bearings, with values corresponding to DIN 620 or ISO standards [S1][S3].",
+      "cited_source_ids": [
+        1,
+        3
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": false,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 133 (exact, chunk 484)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 133,
+          "chunk_index": 484,
+          "source_text_sent": "nce\nSKF single row cylindrical bearings are produced \nwith Normal radial internal clearance as standard; \nthe majority of the bearings are also available with \nC3 radial internal clearance and some with the \nappreciably greater C4 clearance.\nThe values for the clearance correspond to DIN 620, \nPart 4 for the size range covered by this standard \nand are given in Table 1. The values apply to bearings before mounting and under zero measuring \nload.\nSKF full complement cylindrical roller bearings are \nmanufactured with Normal or C3 radial  internal \nclearance as standard. The values for the clearance \nlimits correspond to ISO and are shown in Table 1.\nAxial internal clearance\nCylindrical roller bearings of the NUP type   \ncan serve to locate shafts in both directions, and  \nare manufactured by SKF with axial internal clearance according to Table 2.\n   The values given in Table 2 for axial internal",
+          "source_text_characters": 906,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 59 (exact, chunk 235)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 59,
+          "chunk_index": 235,
+          "source_text_sent": "normal (C0) axial  \ninternal clearance \nC2L  Lower half of C2 axial internal \nclearance \nC0  Normal axial internal clearance  \n(not designated in part number) \nC3  Greater than normal (C0) axial  \ninternal clearance \nC4  Greater than C3 axial internal \nclearance \nF  Machined steel cage \nMA  Machined brass cage, outer ring \ncentered \nN2  Two locating slots in outer ring  \nside face 180° apart \nPHAS  Glass fiber reinforced PEEK cage \nP63  ABEC-3 precision and C3  \ninternal clearance \nLA  Machined light alloy cage, outer  \nring centered\nA 30° contact angle \nB 40° contact angle \nBE  40° contact angle, high capacity,  \nall ISO corners \nC 25° contact angle \nCA  Designed for duplex mounting with \nlower than normal (CB) axial clearance \nCB  Designed for duplex mounting with \nnormal axial clearance \nCC  Designed for duplex mounting with \nlarger than normal (CB) axial clearance \nDGA  Duplex ground for a light preload",
+          "source_text_characters": 920,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 155 (exact, chunk 594)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 155,
+          "chunk_index": 594,
+          "source_text_sent": "ign contact seal, FKM,  \non both sides\n-2RS5  Improved design contact seal, HNBR, \non both sides\nC1 Clearance < C2\nC2 Clearance < Normal\n(C0)* Normal clearance\nC3 Clearance > Normal \nC3H    [Reduced clearance range corresponding to]       \n  the upper half of the C3 clearance range\nC4 Clearance > C3\nC08 RBEC 5 running accuracy, inner & outer rings\nC083 C08 + C3\nC084 C08 + C4\n1. Prefix: 4. Cage designs: 6. Features:",
+          "source_text_characters": 418,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 7 (dense, chunk 17)",
+          "method": "dense",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 7,
+          "chunk_index": 17,
+          "source_text_sent": "[PDF page 7] be omitted. Bearings with bore diameter less \nthan 10 mm are designated by three figures, \nwhere the last figure represents the bore \ndiameter in mm.\n2  Spherical roller bearings and  spherical roller \nthrust bearings\n3 Taper roller bearings\n4 Double row deep groove ball bearings\n5 Thrust ball bearings\n6  Single row deep groove ball bearings \nThe symbol for the type of bearing (6) and / or \nthe first figure (0) of the dimension series may  \nbe omitted. Bearings with bore diameters less \nthan 10 mm are designated by three figures, \nwhere the last figure represents the bore \ndiameter in mm. On sizes 500 and larger mm \nbore, the actual bore diameter is preceded by a \n“/” (e.g. 62 / 520).\n7  Single row angular  contact ball bearings \nThe first figure (0 or 1) of the dimension series \nmay be omitted.\n8 Cylindrical roller thrust bearings\nC  CARB® toroidal roller bearings \nThe C prefix denotes a CARB bearing. CARB is \nSKF’s trademarked name for a toroidal roller\n[PDF page 7] C  CARB® toroidal roller bearings \nThe C prefix denotes a CARB bearing. CARB is \nSKF’s trademarked name for a toroidal roller \nbearing. The designation for CARB bearings \nwith bore diameters less than 500 mm use \nfour digits. The first two digits designate the \ndimension series and the final two digits indicate \nthe bore diameter size. Above 500 mm, a “/” \nseparates the series designation from the act",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [],
+      "reference_answer_in_sent_source_ids": [],
+      "reference_answer_in_neighbor_ids": [],
+      "cites_literal_reference_in_sent_text": false,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "OTHER_SOURCES_SELECTED_REVIEW_SEMANTICS",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 28,
+      "reference_answer": "C2 Bearing internal clearance smaller than Normal (CN)",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 59 (exact, chunk 235)",
+        "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 404 (exact, chunk 960)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 392 (exact, chunk 938)",
+        "[S4] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 28 (dense, chunk 41)"
+      ],
+      "reference_source_ids": [
+        4
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.498,
+      "input_tokens": 2724,
+      "output_tokens": 46,
+      "load_seconds": 2.315,
+      "prompt_seconds": 83.611,
+      "generation_seconds": 5.371,
+      "total_seconds": 92.81,
+      "answer": "The C2 clearance suffix indicates less than normal radial internal clearance. This applies to deep groove ball bearings and CARB toroidal roller bearings, as shown in the radial clearance data for these types [S3][S2].",
+      "cited_source_ids": [
+        2,
+        3
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": false,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 59 (exact, chunk 235)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 59,
+          "chunk_index": 235,
+          "source_text_sent": "Angular contact ball bearings\n57\n7205 BE CB Y HC5\nC2  Less than normal (C0) axial  \ninternal clearance \nC2L  Lower half of C2 axial internal \nclearance \nC0  Normal axial internal clearance  \n(not designated in part number) \nC3  Greater than normal (C0) axial  \ninternal clearance \nC4  Greater than C3 axial internal \nclearance \nF  Machined steel cage \nMA  Machined brass cage, outer ring \ncentered \nN2  Two locating slots in outer ring  \nside face 180° apart \nPHAS  Glass fiber reinforced PEEK cage \nP63  ABEC-3 precision and C3  \ninternal clearance \nLA  Machined light alloy cage, outer  \nring centered\nA 30° contact angle \nB 40° contact angle \nBE  40° contact angle, high capacity,  \nall ISO corners \nC 25° contact angle \nCA  Designed for duplex mounting with \nlower than normal (CB) axial clearance \nCB  Designed for duplex mounting with \nnormal axial clearance \nCC  Designed for duplex mounting with \nlarger than normal (CB) axial clearance \nDGA  Duplex ground for a light preload",
+          "source_text_characters": 984,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 404 (exact, chunk 960)",
+          "method": "exact",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 404,
+          "chunk_index": 960,
+          "source_text_sent": "Appendix E-14\nRadial internal clearance of CARB toroidal roller bearings with a taper ed bore\nBore \ndiameter\nRadial internal clearance\nC2 Normal C3 C4 C5\nd\nover incl. min max min max min max min max min max\nmm  ¿m          \n18 24 15 35 30 45 40 55 55 70 65 85\n24 30 20 40 35 55 50 65 65 85 80 100\n30 40 25 50 45 65 60 80 80 100 100 125\n40 50 30 55 50 75 70 95 90 120 115 145\n50 65 40 65 60 90 85 115 110 150 145 185\n65 80 50 80 75 110 105 140 135 180 175 220\n80 100 60 100 95 135 130 175 170 220 215 275\n100 120 75 115 115 155 155 205 200 255 255 325\n120 140 90 135 135 180 180 235 230 295 290 365\n140 160 100 155 155 215 210 270 265 340 335 415\n160 180 115 175 170 240 235 305 300 385 380 470\n180 200 130 195 190 260 260 330 325 420 415 520\n200 225 140 215 210 290 285 365 360 460 460 575\n225 250 160 235 235 315 315 405 400 515 510 635\n250 280 170 260 255 345 340 445 440 560 555 695\n280 315 195 285 280 380 375 485 480 620 615 765\n315 355 220 320 315 420 415 545 540 680 675 850",
+          "source_text_characters": 981,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 392 (exact, chunk 938)",
+          "method": "exact",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 392,
+          "chunk_index": 938,
+          "source_text_sent": "Appendices \nAppendix E-1\nRadial internal clearance of deep groove ball bearings\nBore \ndiameter\nRadial internal clearance\nC2 Normal C3 C4 C5\nd\nover incl. min max min max min max min max min max\nmm  ¿m          \n2,5 6 1) 0 7 2 13 8 23 3 3 3 3\n6 10 1) 0 7 2 13 8 23 14 29 20 37\n10 18 0 9 3 18 11 25 18 33 25 45\n18 24 0 10 5 20 13 28 20 36 28 48\n24 30 1 11 5 20 13 28 23 41 30 53\n30 40 1 11 6 20 15 33 28 46 40 64\n40 50 1 11 6 23 18 36 30 51 45 73\n50 65 1 15 8 28 23 43 38 61 55 90\n65 80 1 15 10 30 25 51 46 71 65 105\n80 100 1 18 12 36 30 58 53 84 75 120\n100 120 2 20 15 41 36 66 61 97 90 140\n120 140 2 23 18 48 41 81 71 114 105 160\n140 160 2 23 18 53 46 91 81 130 120 180\n160 180 2 25 20 61 53 102 91 147 135 200\n180 200 2 30 25 71 63 117 107 163 150 230\n200 225 2 35 25 85 75 140 125 195 175 265\n225 250 2 40 30 95 85 160 145 225 205 300\n250 280 2 45 35 105 90 170 155 245 225 340\n280 315 2 55 40 115 100 190 175 270 245 370\n315 355 3 60 45 125 110 210 195 300 275 410",
+          "source_text_characters": 966,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 28 (dense, chunk 41)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 28,
+          "chunk_index": 41,
+          "source_text_sent": "[PDF page 27] Bearing series\nCode Bearing type\n0 Double row angular contact ball \nbearing\n1 Self-aligning ball bearing\n2 Spherical roller bearing, spherical \nroller thrust bearing\n3 T apered roller bearing\n4 Double row deep groove ball bearing\n5 Thrust ball bearing\n6 Single row deep groove ball bearing\nCode Bearing type\n7 Single row angular contact ball \nbearing\n8 Cylindrical roller thrust bearing\nC CARB toroidal roller bearing\nN Cylindrical roller bearing. Two or more \nletters are used to identify the number \nof the rows or the configuration of the \nflanges, e.g. NJ, NU, NUP, NN, NNU, \nNNCF etc.\nCode Bearing type\nQJ Four-point contact ball bearing\nT T apered roller bearing in accordance \nwith ISO 355-2007\nDiagram 1\nDesignation system for SKF standard metric ball and roller bearings\n23\n[PDF page 28] Basics\nDesignation suffixes\nDesignation suffixes are used to identify designs, \nvariants or features that differ from the original \nor current standard bearing. Some of the most \ncommonly used designation suffixes are listed \nhere.\nCN Normal internal clearance, normally only \nused together with an additional letter \nthat identifies a reduced or displaced \nclearance range\nCS  Sheet steel reinforced contact seal of \nacrylonitrile-butadiene rubber (NBR)  \non one side of the bearing\n2CS CS contact seal on both sides of the \nbearing\nCS2 Sheet steel reinforced contact seal of \nfluoro rubb",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        4
+      ],
+      "reference_answer_in_sent_source_ids": [],
+      "reference_answer_in_neighbor_ids": [
+        4
+      ],
+      "cites_literal_reference_in_sent_text": false,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_ONLY_IN_NEIGHBOR_WINDOW",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 28,
+      "reference_answer": "C4 Bearing internal clearance greater than C3",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 59 (exact, chunk 235)",
+        "[S2] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 155 (exact, chunk 594)",
+        "[S3] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 129 (exact, chunk 466)",
+        "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 24 (dense, chunk 105)"
+      ],
+      "reference_source_ids": [],
+      "reference_in_selected_sources": false,
+      "retrieval_seconds": 1.51,
+      "input_tokens": 1379,
+      "output_tokens": 47,
+      "load_seconds": 2.309,
+      "prompt_seconds": 38.38,
+      "generation_seconds": 4.252,
+      "total_seconds": 46.466,
+      "answer": "The C4 clearance suffix indicates greater than normal axial internal clearance, specifically greater than C3. This applies to angular contact ball bearings and other bearing types where axial internal clearance is specified [S1][S2][S3].",
+      "cited_source_ids": [
+        1,
+        2,
+        3
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": false,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 59 (exact, chunk 235)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 59,
+          "chunk_index": 235,
+          "source_text_sent": "f C2 axial internal \nclearance \nC0  Normal axial internal clearance  \n(not designated in part number) \nC3  Greater than normal (C0) axial  \ninternal clearance \nC4  Greater than C3 axial internal \nclearance \nF  Machined steel cage \nMA  Machined brass cage, outer ring \ncentered \nN2  Two locating slots in outer ring  \nside face 180° apart \nPHAS  Glass fiber reinforced PEEK cage \nP63  ABEC-3 precision and C3  \ninternal clearance \nLA  Machined light alloy cage, outer  \nring centered\nA 30° contact angle \nB 40° contact angle \nBE  40° contact angle, high capacity,  \nall ISO corners \nC 25° contact angle \nCA  Designed for duplex mounting with \nlower than normal (CB) axial clearance \nCB  Designed for duplex mounting with \nnormal axial clearance \nCC  Designed for duplex mounting with \nlarger than normal (CB) axial clearance \nDGA  Duplex ground for a light preload",
+          "source_text_characters": 863,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 155 (exact, chunk 594)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 155,
+          "chunk_index": 594,
+          "source_text_sent": "ance < Normal\n(C0)* Normal clearance\nC3 Clearance > Normal \nC3H    [Reduced clearance range corresponding to]       \n  the upper half of the C3 clearance range\nC4 Clearance > C3\nC08 RBEC 5 running accuracy, inner & outer rings\nC083 C08 + C3\nC084 C08 + C4\n1. Prefix: 4. Cage designs: 6. Features:",
+          "source_text_characters": 295,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 129 (exact, chunk 466)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 129,
+          "chunk_index": 466,
+          "source_text_sent": "ical roller bearings\n127\n  N 310 EC M / C3 V W23B\n1\n2\n3\n4\n5\n6\nC1  Clearance < C2\nC2  Clearance < Normal \n(C0)* Normal internal clearance\nC3  Clearance > Normal\nC4  Clearance > C3\n* Not marked on bearing or package\nN   Two integral flanges on  \n    inner ring, flangeless outer ring\nNU  Two integral flanges on  \n    outer ring, flangeless inner ring\nNJ  One flange on inner ring, \n    two flanges on outer ring\nNUP Two integral flanges on  \n    outer ring, one integral  \n    flange on inner ring and  \n    one loose flange on inner ring\nNCF Full complement, two flanges  \n    on inner ring, one flange  \n    on outer ring, with snap ring\nNJG Full complement with one \n    flange on inner ring, and two  \n    flanges on outer ring\nNNCF Two-row, full complement, \n    three flanges on inner ring,  \n    one flange on outer ring,  \n    with snap ring\nNNF Two-row, full complement\nNNCL Double row CRB with no outer  \n    ring integral flanges, only one  \n    centrally located snap ring",
+          "source_text_characters": 983,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 24 (dense, chunk 105)",
+          "method": "dense",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 24,
+          "chunk_index": 105,
+          "source_text_sent": "[PDF page 24] is true of taper roller bearings except in bearing \narrangements where stiffness is desired, e.g. pinion \nbearing  arrange ments, where the bearings are \nmounted with a certain amount of preload  \n(Bearing preload, page 10).\nThe bearing internal clearance referred to as Normal has been selected so that a suitable operational \nclearance will be obtained when bearings are \nmounted with the fits usually recommended and \noperating conditions are normal. Where operating \nand mounting conditions differ from the normal, \ne.g. where interference fits are used for both \nbearing rings, unusual temperatures prevail etc., \nbearings with greater or smaller internal clearance \nthan Normal are required. In such cases, SKF \nrecommends checking residual clearance in the \nbearing after it has been mounted.\nBearings having an internal clearance other than \nNormal are identified by the suffixes C1 to C5  \n(Table 7).\nT ables giving the clearance values for the various\n[PDF page 24] Normal are identified by the suffixes C1 to C5  \n(Table 7).\nT ables giving the clearance values for the various \nbearing types will be found in the text preceding \nthe relevant product section. For paired single row \nangular contact ball bearings and taper roller bearings, double row angular contact ball bearings and \nfour-point contact ball bearings, values for the axial \ninternal clearance are given inste",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [],
+      "reference_answer_in_sent_source_ids": [],
+      "reference_answer_in_neighbor_ids": [],
+      "cites_literal_reference_in_sent_text": false,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "OTHER_SOURCES_SELECTED_REVIEW_SEMANTICS",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 28,
+      "reference_answer": "K30 Tapered bore, taper 1:30",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196802809de_pdf_preview_medium.pdf — PDF page 857 (exact, chunk 2226)",
+        "[S2] 0901d196802809de_pdf_preview_medium.pdf — PDF page 792 (exact, chunk 2046)",
+        "[S3] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 187 (exact, chunk 750)",
+        "[S4] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 28 (dense, chunk 41)"
+      ],
+      "reference_source_ids": [],
+      "reference_in_selected_sources": false,
+      "retrieval_seconds": 1.515,
+      "input_tokens": 1466,
+      "output_tokens": 46,
+      "load_seconds": 2.303,
+      "prompt_seconds": 41.001,
+      "generation_seconds": 4.175,
+      "total_seconds": 49.008,
+      "answer": "The K30 designation suffix indicates a bearing with a tapered bore having a taper of 1:30. This applies to tapered roller bearings and other SKF standard metric bearings [S1][S2][S3].",
+      "cited_source_ids": [
+        1,
+        2,
+        3
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": false,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196802809de_pdf_preview_medium.pdf — PDF page 857 (exact, chunk 2226)",
+          "method": "exact",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 857,
+          "chunk_index": 2226,
+          "source_text_sent": "ls, snap ring groove, etc.)\n-CS5, -2CS5 Contact seal, HNBR, on one or both sides \n-NS, -2NS Contact seal, NBR, on one or both sides\nK T apered bore, taper 1:12\nK30 T apered bore, taper 1:30\nGroup 3: Cage design\n– Stamped steel cage, roller centred \nM Machined brass cage, roller centred \nMB(1) Machined brass cage, inner ring centred \nTN9 Glass fibre reinforced PA46 cage, roller centred \nV Full complement of rollers (no cage) \n \nGroup 4.1: Materials, heat treatment\nHA3 Case-hardened inner ring\nGroup 4.2: Accuracy, clearance, preload, quiet running\nC08 Geometrical tolerances to class P5 \nC2 Radial internal clearance smaller than Normal \nC3 Radial internal clearance greater than Normal \nC4 Radial internal clearance greater than C3",
+          "source_text_characters": 736,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196802809de_pdf_preview_medium.pdf — PDF page 792 (exact, chunk 2046)",
+          "method": "exact",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 792,
+          "chunk_index": 2046,
+          "source_text_sent": ", HNBR, on one or both sides\n-RS, -2RS Contact seal, NBR, on one or both sides\n-RS5, -2RS5 Contact seal, HNBR, on one or both sides\nK T apered bore, taper 1:12\nK30 T apered bore, taper 1:30\nGroup 3: Cage design\nF Machined steel cage, inner ring centred\nFA Machined steel cage, outer ring centred\nJ Stamped steel cage, inner ring centred \nJA Stamped steel cage, outer ring centred\nMA Machined brass cage, outer ring centred \n790\n9",
+          "source_text_characters": 429,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 187 (exact, chunk 750)",
+          "method": "exact",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 187,
+          "chunk_index": 750,
+          "source_text_sent": "CARB\n185\n C2222 KV TN9 / C3\n1\n2\n3\n4\nK   Bearing with 1 to 12 tapered  \n    bore\nK30 Bearing with 1 to 30 tapered  \n    bore\n1. Variations:\nV   Full complement bearing  \n    (without cage)\n2. Internal design:\nTN9 Nylon cage, rolling element  \n guided\nM Machined brass cage  \n (large bore > 500 mm only)\n– No cage suffix indicates \n window-type sheet steel cage\n3. Cage designs:\nC2 Radial internal clearance \n < Normal\n(CO)* Normal radial internal  \n clearance \nC3 Radial internal clearance \n > Normal\nC4 Radial internal clearance \n > C3\nC08 RBEC class 5 (ISO class P5)  \n running accuracy\nHA3 Case hardened inner ring\nVE240 Bearing modified for greater  \n axial displacement\n2CS5 Two synthetic rubber seals  \n with Kluber grease\nVG114 Hardened steel cage\nVQ424 Closer tolerances than C08\nGEM9  70% - 100% fill of SKF  \ngrease LGHB 2\n4. Clearance & features:\n*Not marked on bearing or package\nCARB\n®\n \nToroidal roller bearings",
+          "source_text_characters": 924,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 28 (dense, chunk 41)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 28,
+          "chunk_index": 41,
+          "source_text_sent": "[PDF page 27] Bearing series\nCode Bearing type\n0 Double row angular contact ball \nbearing\n1 Self-aligning ball bearing\n2 Spherical roller bearing, spherical \nroller thrust bearing\n3 T apered roller bearing\n4 Double row deep groove ball bearing\n5 Thrust ball bearing\n6 Single row deep groove ball bearing\nCode Bearing type\n7 Single row angular contact ball \nbearing\n8 Cylindrical roller thrust bearing\nC CARB toroidal roller bearing\nN Cylindrical roller bearing. Two or more \nletters are used to identify the number \nof the rows or the configuration of the \nflanges, e.g. NJ, NU, NUP, NN, NNU, \nNNCF etc.\nCode Bearing type\nQJ Four-point contact ball bearing\nT T apered roller bearing in accordance \nwith ISO 355-2007\nDiagram 1\nDesignation system for SKF standard metric ball and roller bearings\n23\n[PDF page 28] Basics\nDesignation suffixes\nDesignation suffixes are used to identify designs, \nvariants or features that differ from the original \nor current standard bearing. Some of the most \ncommonly used designation suffixes are listed \nhere.\nCN Normal internal clearance, normally only \nused together with an additional letter \nthat identifies a reduced or displaced \nclearance range\nCS  Sheet steel reinforced contact seal of \nacrylonitrile-butadiene rubber (NBR)  \non one side of the bearing\n2CS CS contact seal on both sides of the \nbearing\nCS2 Sheet steel reinforced contact seal of \nfluoro rubb",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        4
+      ],
+      "reference_answer_in_sent_source_ids": [],
+      "reference_answer_in_neighbor_ids": [],
+      "cites_literal_reference_in_sent_text": false,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_PAGE_SELECTED_TEXT_NOT_FOUND",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 29,
+      "reference_answer": "2RS1 RS1 contact seal on both sides of the bearing",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196802809de_pdf_preview_medium.pdf — PDF page 406 (exact, chunk 1074)",
+        "[S2] 0901d196802809de_pdf_preview_medium.pdf — PDF page 367 (exact, chunk 977)",
+        "[S3] 0901d196802809de_pdf_preview_medium.pdf — PDF page 451 (exact, chunk 1176)",
+        "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 158 (dense, chunk 609)"
+      ],
+      "reference_source_ids": [],
+      "reference_in_selected_sources": false,
+      "retrieval_seconds": 1.514,
+      "input_tokens": 1323,
+      "output_tokens": 43,
+      "load_seconds": 2.313,
+      "prompt_seconds": 36.222,
+      "generation_seconds": 3.923,
+      "total_seconds": 43.985,
+      "answer": "The 2RS1 suffix indicates a contact seal made of NBR on both sides of the bearing. This applies to sealed bearings with external seal design as specified in [S2] and [S3].",
+      "cited_source_ids": [
+        2,
+        3
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": false,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196802809de_pdf_preview_medium.pdf — PDF page 406 (exact, chunk 1074)",
+          "method": "exact",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 406,
+          "chunk_index": 1074,
+          "source_text_sent": "have heavy preload \n-2RS1 Contact seal, NBR, on both sides\n-2RZ Non-contact seal, NBR, on both sides\n-2Z Shield on both sides\nGroup 3: Cage design\n– Stamped steel cage, ball centred (double row bearing)\nF Machined steel cage, ball centred\nFA Machined steel cage, outer ring centred\nJ Stamped steel cage, ball centred (single row bearing)\nJ1 Stamped steel cage, ball centred (double row bearing with a two-piece inner ring)\nM Machined brass cage, ball centred; different designs are identified by a number following \nthe M, e g  M2\nMA Machined brass cage, outer ring centred  \nMB Machined brass cage, inner ring centred\nP Glass fibre reinforced PA66 cage, ball centred\nPH Glass fibre reinforced PEEK cage, ball centred\nPHAS Glass fibre reinforced PEEK cage, with lubrication grooves in the guiding surfaces, outer \nring centred\nTN9 Glass fibre reinforced PA66 cage, ball centred\nY Stamped brass cage, ball centred\n404\n3",
+          "source_text_characters": 918,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196802809de_pdf_preview_medium.pdf — PDF page 367 (exact, chunk 977)",
+          "method": "exact",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 367,
+          "chunk_index": 977,
+          "source_text_sent": "ls, snap ring groove, etc.)\n-2F Contact seal, NBR, additional plain flinger, on both sides\n-2RF Contact seal, NBR, additional rubberized flinger, on both sides\n-2RS1 Contact seal, NBR, on both sides",
+          "source_text_characters": 198,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196802809de_pdf_preview_medium.pdf — PDF page 451 (exact, chunk 1176)",
+          "method": "exact",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 451,
+          "chunk_index": 1176,
+          "source_text_sent": "30\nSuffixes\nGroup 1: Internal design\nE Optimized internal design for increased load carrying capacity\nGroup 2: External design (seals, snap ring groove, etc.)\n-2RS1 Contact seal, NBR, on both sides\nK T apered bore, taper 1:12\nGroup 3: Cage design\nM Machined brass cage, ball centred\nTN9 Glass fibre reinforced PA66 cage, ball centred \nGroup 4.1: Materials, heat treatment\nGroup 4.2: Accuracy, clearance, preload, quiet running\nC2 Radial internal clearance smaller than Normal\nC3 Radial internal clearance greater than Normal\nGroup 4.3: Bearing sets, matched bearings\nGroup 4.4: Stabilization\nGroup 4.5: Lubrication\nW64 Solid Oil\nGroup 4.6: Other variants\n449\n4",
+          "source_text_characters": 660,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 158 (dense, chunk 609)",
+          "method": "dense",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 158,
+          "chunk_index": 609,
+          "source_text_sent": "[PDF page 158] accordingly have the same basic load ratings. \nSealed CC design bearings are kept within ISO \nstandards,  but the basic load ratings differ slightly \nfrom the corresponding open bearings due to the \nadjusted contact angle. The effect on calculated life \ncan be considered negligible for moderate  \naxial loads.\nThe three current designs of seals will be replaced \nby one design, with an improved seal recess to \nfacilitate efficient mounting, a seal lip with an \noptimized contact pressure and a rubberized side \nface. The new seal design (suffix RS) replaces the \ncurrent design (suffix CS) for the small sealed SRB \n(D to around 180 mm).\nTwo different seal materials are standard. NBR is \nstandard for the small assortment (D to around \n180 mm) and HNBR is standard for the rest of \nthe sealed assortment. Please note that for the \nimproved small assortment, i.e. RS-design, HNBR \nis colored brown. FKM is available for certain sizes.\nNBR is intended for normal operating tempera-\n[PDF page 158] improved small assortment, i.e. RS-design, HNBR \nis colored brown. FKM is available for certain sizes.\nNBR is intended for normal operating temperatures, up to 90 °C, identified by the suffix 2CS or \n2RS HNBR is intended for both normal and high \noperating temperatures, up to 150 °C, identified \nby suffix 2CS5 or 2RS5. FKM is intended for both \nnormal and high operating temperatures, ",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [],
+      "reference_answer_in_sent_source_ids": [],
+      "reference_answer_in_neighbor_ids": [],
+      "cites_literal_reference_in_sent_text": false,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "OTHER_SOURCES_SELECTED_REVIEW_SEMANTICS",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 43,
+      "reference_answer": "keep lubricant in and contaminants out",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 43 (dense, chunk 81)",
+        "[S2] 0901d196802809de_pdf_preview_medium.pdf — PDF page 196 (dense, chunk 523)",
+        "[S3] 0901d196802809de_pdf_preview_medium.pdf — PDF page 197 (dense, chunk 525)",
+        "[S4] 0901d196802809de_pdf_preview_medium.pdf — PDF page 348 (dense, chunk 936)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.401,
+      "input_tokens": 1739,
+      "output_tokens": 186,
+      "load_seconds": 2.306,
+      "prompt_seconds": 49.994,
+      "generation_seconds": 19.255,
+      "total_seconds": 72.975,
+      "answer": "The purpose of external dynamic seals in bearing arrangements is to prevent the ingress of contaminants and the leakage of lubricant, thereby maintaining the cleanliness of the lubricant and ensuring the service life of the bearings [S1]. These seals are specifically designed to operate in contact with sliding surfaces, such as the shaft or housing, and are categorized as dynamic seals due to their interaction with moving components [S1]. They contribute to the overall performance of the bearing system by minimizing contamination and friction, which are critical factors in bearing longevity and operational efficiency [S3]. Additionally, in highly contaminated environments, multi-lip or flinger seals are employed to enhance protection, with the flinger lip sealing axially against the standard seal and the space between it and the inner ring shoulder filled with grease to provide additional defense [S4]. These seals are particularly effective in managing dynamic misalignment and preventing contaminant ingress through labyrinth designs [S4].",
+      "cited_source_ids": [
+        1,
+        3,
+        4
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 43 (dense, chunk 81)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 43,
+          "chunk_index": 81,
+          "source_text_sent": "[PDF page 42] ring. The side of the collar facing the shaft shoulder should be relieved so that it does not contact \nthe shaft fillet († fig. 19).\nCARB toroidal roller bearings\nCARB toroidal roller bearings can accommodate \naxial expansion of the shaft within the bearing.  \nTo be sure that these axial displacements of the \nshaft with respect to the housing can take place, \nit is necessary to provide adequate space on both \nsides of the bearing († fig. 20). \nTo calculate the required abutment width,  visit \nwww.skf.com/bearings.\nFig. 19\nFig. 20\nCareq Careq\n38\n[PDF page 43] 1\nSealing arrangements\nSealing arrangements\nThe performance of a sealing arrangement is \nvital to the cleanliness of the lubricant and the \nservice life of the bearings. Where seals for rolling \nbearings are concerned, a distinction is made \nbetween seals that are integral to the bearing \nand those that are positioned outside the \nbearing.\nExternal seals \nThere are two broad categories of external seals:\n\" contact seals\n\" non-contact seals\nSeals in contact with stationary surfaces are \nknown as static seals and their effectiveness \ndepends on the radial or axial deformation of \ntheir cross section when installed. Typical \nex amples include gaskets and O-rings. Seals in \ncontact with sliding surfaces are called dynamic \nseals and are used to seal passages between a \nstationary component, e.g. a housing, and a \n",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196802809de_pdf_preview_medium.pdf — PDF page 196 (dense, chunk 523)",
+          "method": "dense",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 196,
+          "chunk_index": 523,
+          "source_text_sent": "[PDF page 195] Troubleshooting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 213\n193\nB.8 Sealing, mounting and dismounting\nB.8 Sealing, mounting and \ndismounting\n[PDF page 196] External sealing\nBearing arrangements generally include a \nshaft, bearings, housing(s), lubricant, associated components, and seals  Seals are vital \nto the cleanliness of the lubricant and the \nservice life of the bearings \nThe section on Integral sealing, page 189, \ngives a general description of the integral \nseals used in capped bearings  For detailed \ninformation, refer to the relevant product \nsections  \nThis section describes seals outside the \nbearing, and how they affect bearing performance  Because of their importance for \nbearing applications, this section deals \nexclusively with non-contact and contact \nshaft seals, their various designs and \nexecutions \nThis section is the last step in the Bearing \nselection process and it covers:\n• External sealing \nHow to select appropriate seals for rolling \nbearing applications and the different \ntypes of seal available \n• Mounting and dismounting \nThe preparation and guidelines for \nmounting and dismounting bearings\n[PDF page 196] types of seal available \n• Mounting and dismounting \nThe preparation and guidelines for \nmounting and dismounting bearings \n• Inspection and monitoring \nVarious aspects of inspecting and monitoring bearings",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196802809de_pdf_preview_medium.pdf — PDF page 197 (dense, chunk 525)",
+          "method": "dense",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 197,
+          "chunk_index": 525,
+          "source_text_sent": "[PDF page 196] types of seal available \n• Mounting and dismounting \nThe preparation and guidelines for \nmounting and dismounting bearings \n• Inspection and monitoring \nVarious aspects of inspecting and monitoring bearings in operation for the purpose of preventing problems, and an \nintroduction to troubleshooting \n194\nB.8 Sealing, mounting and dismounting\nB 8 Sealing, mounting and \ndismounting\n[PDF page 197] External sealing\nSeal selection criteria\nSeals for bearing applications should provide \nmaximum protection with a minimum \namount of friction and wear, under the prevailing operating conditions  Because bearing performance and service life are so \nclosely tied to the effectiveness and cleanliness of the lubricant, the seal is a key component  For additional information on the \ninfluence of solid contaminants on bearing \nperformance, refer to Contamination factor, \nηc, page 104\nMany factors must be considered when \nselecting the most suitable seal for a particular bearing-shaft-housing system  These \ninclude: \n• the lubricant type: oil or grease\n• the contaminant type: particles or fluid or \nboth\n• the circumferential speed at the seal lip\n• the shaft arrangement: horizontal or \nvertical\n• possible shaft misalignment or deflection\n• run-out and concentricity\n• available space\n• seal friction and the resulting temperature \nincrease\n• environmental influences\n• cost\n[PDF page ",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196802809de_pdf_preview_medium.pdf — PDF page 348 (dense, chunk 936)",
+          "method": "dense",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 348,
+          "chunk_index": 936,
+          "source_text_sent": "[PDF page 348] 2 Insert bearings (Y-bearings)\nMultiple seals\n• are recommended for very contaminated \nenvironments\n• consist of a standard seal and a flinger \nwith a vulcanized NBR lip, which seals \naxially against the standard seal (fig. 22, \ndesignation suffix 2RF)\n• have the space between the flinger lip and \nthe inner ring shoulder filled with grease \nto provide additional protection\n• are only available for bearings with an \ninner ring extended on both sides\n5-lip seals\n• are recommended for extremely contaminated environments, such as agricultural \napplications\n• are patented by SKF\n• consist of a sheet steel insert with a \n vulcanized 5-lip contact seal made of a \nlow-friction NBR compound (fig. 23):\n – The steel insert is held in place by a \ngroove in the bearing outer ring and \nprotects the seal from solid \ncontaminants \n – Each seal lip has a different design to \nprovide superior sealing performance in \nresponse to different operating conditions, including dynamic misalignment\n[PDF page 348] provide superior sealing performance in \nresponse to different operating conditions, including dynamic misalignment \n – The outermost and innermost lips act as \na labyrinth to prevent contaminant \ningress and grease leakage, \nrespectively \n – The three inner lips make constant \n contact with the inner ring shoulder \n• are only available for bearings with an \ninner ring extended on",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": false,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_ONLY_IN_NEIGHBOR_WINDOW",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 45,
+      "reference_answer": "Keep bearings in their original unopened packages",
+      "source_count": 3,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 45 (dense, chunk 87)",
+        "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 51 (dense, chunk 103)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 50 (dense, chunk 100)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.423,
+      "input_tokens": 1441,
+      "output_tokens": 169,
+      "load_seconds": 2.305,
+      "prompt_seconds": 39.921,
+      "generation_seconds": 16.451,
+      "total_seconds": 60.117,
+      "answer": "Rolling bearings should be stored flat in a vibration-free, dry area with a cool, steady temperature and no drafts to prevent corrosion [S1]. The relative humidity of the storage area should be controlled at 75% at 20 °C (68 °F), 60% at 22 °C (72 °F), or 50% at 25 °C (77 °F), depending on the temperature [S1]. Bearings must be kept in their original unopened packages until immediately prior to mounting to prevent exposure to dust and moisture, which can cause corrosion [S1]. This practice ensures that the bearing components remain protected from contamination [S1]. Additionally, plastic or foil wrapping can be used to cover bearings and machine components before mounting to prevent contamination [S2].",
+      "cited_source_ids": [
+        1,
+        2
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 45 (dense, chunk 87)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 45,
+          "chunk_index": 87,
+          "source_text_sent": "[PDF page 45] 1\nStorage of bearings, seals and lubricants\nStorage of bearings, seals \nand lubricants\nThe conditions under which bearings, seals and \nlubricants are stored can have an adverse effect \non their performance. Inventory control can also \nplay an important role in performance, particularly if seals and lubricants are involved. Therefore, SKF recommends a <first in, first out= \ninventory policy. \nStorage of bearings, bearing units and \nhousings\nStorage conditions\nTo maximize the service life of bearings, SKF  \nrecommends the following basic housekeeping \npractices:\n\" Store bearings flat, in a vibration-free, dry \narea with a cool, steady temperature. There \nshould not be a draft in the stocking area.\n\" Control and limit the relative humidity of the \nstorage area as follows:\n – 75% at 20 °C (68 °F)\n – 60% at 22 °C (72 °F)\n – 50% at 25 °C (77 °F)\n\" Keep bearings in their original unopened \npackages until immediately prior to mounting, \nto prevent dust and moisture con tam in ation as\n[PDF page 45] \" Keep bearings in their original unopened \npackages until immediately prior to mounting, \nto prevent dust and moisture con tam in ation as \nwell as corrosion of the bearing components.\nNOTE:  Machines on standby should be rotated \nor run as frequently as possible to redistribute \nthe grease within the bearings and change the \nposition of the rolling elements relative to the \nr",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 51 (dense, chunk 103)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 51,
+          "chunk_index": 103,
+          "source_text_sent": "[PDF page 50] 2\n3 \n4 \na b\n1 2\n3 \na b\n4 \nFor additional information about SKF \nmounting tools, including mechanical tools, \nhydraulic tools, heating equipment and \ngloves, visit www.mapro.skf.com.\nFor detailed mounting instructions for  \nspecific bearings (per bearing designation), \nvisit www.skf.com/mount.\nThe SKF Reliability Maintenance Institute \n(RMI) offers a comprehensive range of training courses in mounting († Training, starting on page 326). Contact your local SKF \nrepresentative for additional information,  \nor visit www. skf.com/services.\n46\n[PDF page 51] 2\nPreparations prior to mounting\nlarge bearings, steps need to be taken to protect \nthe bearing and mounting position from contaminants such as dust, dirt and moisture, until  \ninstallation has been completed. This can be \ndone by covering or wrapping bearings, machine \ncomponents etc. with plastic or foil.\nNOTE:  It is better to prevent bearings from  \nbecoming dirty than to clean them. Many bearing \ntypes cannot be separated and are therefore  \ndifficult to clean.\nRemoving the preservative from new \nbearings\nBearings should be left in their original packages \nuntil immediately before mounting so that  \nthey will not be exposed to any contaminants, \nespecially dirt. Normally, the preservative applied \nto new bearings does not need to be completely \nremoved. It is only necessary to wipe off the outside diameter and b",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 50 (dense, chunk 100)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 50,
+          "chunk_index": 100,
+          "source_text_sent": "[PDF page 49] Single row tapered roller bearings . . . . . . . 84\nDouble row and multi-row tapered  \nroller bearings . . . . . . . . . . . . . . . . . . . . . . 89\nMounting spherical roller and CARB  \ntoroidal roller bearings . . . . . . . . . . . . . . . . . . 90\nSealed spherical roller bearings . . . . . . . . . 90\nCARB toroidal roller bearings . . . . . . . . . . . 91\n45\n[PDF page 50] Mounting rolling bearings\nPreparations prior to \nmounting\nRolling bearings are reliable machine elements \nthat can provide long service life, provided they \nare properly mounted and maintained. Proper \nmounting calls for experience as well as care, \ncleanliness, accuracy, the correct mounting \nmethod and the use of appropriate tools for  \nthe job.\nPlanning\nPrior to mounting, study any drawings or instructions to determine: \n\" the correct order in which to assemble the \nvarious components\n\" the correct bearing type, size and variant\n\" the appropriate lubricant and quantity to be \nused\n\" the appropriate mounting method\n\" the appropriate mounting tools\nThe tools and methods used to mount rolling \nbearings often depend on the size of the bearing. \nGenerally, bearings can be categorized as:\n\" small bearings: bore diameter d f 80 mm\n\" medium-size bearings: bore diameter 80 mm \n< d < 200 mm\n\" large bearings: bore diameter d g 200 mm\nCleanliness\n[PDF page 50] \" medium-size bearings: bore diameter 80 mm",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 45,
+      "reference_answer": "first in, first out",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 45 (dense, chunk 86)",
+        "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 5 (dense, chunk 4)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 1 (dense, chunk 0)",
+        "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 56 (dense, chunk 130)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.431,
+      "input_tokens": 1552,
+      "output_tokens": 63,
+      "load_seconds": 2.312,
+      "prompt_seconds": 43.311,
+      "generation_seconds": 6.114,
+      "total_seconds": 53.184,
+      "answer": "SKF recommends a \"first in, first out\" (FIFO) inventory policy for stored bearings and lubricants to ensure optimal performance and minimize the risk of degradation due to storage conditions [S1]. This policy is particularly important for seals and lubricants, where inventory control directly affects performance [S1].",
+      "cited_source_ids": [
+        1
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": true,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 45 (dense, chunk 86)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 45,
+          "chunk_index": 86,
+          "source_text_sent": "[PDF page 44] shields, but with improved seal performance. \nThey are lubricated for life and should not be \nrelubricated.\nFig. 24\na b c d\ne f g\nFig. 25\na b c\n40\n[PDF page 45] 1\nStorage of bearings, seals and lubricants\nStorage of bearings, seals \nand lubricants\nThe conditions under which bearings, seals and \nlubricants are stored can have an adverse effect \non their performance. Inventory control can also \nplay an important role in performance, particularly if seals and lubricants are involved. Therefore, SKF recommends a <first in, first out= \ninventory policy. \nStorage of bearings, bearing units and \nhousings\nStorage conditions\nTo maximize the service life of bearings, SKF  \nrecommends the following basic housekeeping \npractices:\n\" Store bearings flat, in a vibration-free, dry \narea with a cool, steady temperature. There \nshould not be a draft in the stocking area.\n\" Control and limit the relative humidity of the \nstorage area as follows:\n – 75% at 20 °C (68 °F)\n – 60% at 22 °C (72 °F)\n – 50% at 25 °C (77 °F)\n\" Keep bearings in their original unopened \npackages until immediately prior to mounting, \nto prevent dust and moisture con tam in ation as\n[PDF page 45] \" Keep bearings in their original unopened \npackages until immediately prior to mounting, \nto prevent dust and moisture con tam in ation as \nwell as corrosion of the bearing components.\nNOTE:  Machines on standby should",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 5 (dense, chunk 4)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 5,
+          "chunk_index": 4,
+          "source_text_sent": "[PDF page 3] 11 Bearing damage and their causes . . . . . . . . . . . . . . . 288\n12 Maintenance support . . . . . . . . . . . . . . . . . . . . . . . . .  324\n13 Appendices  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  332\n14 Index  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  438\n[PDF page 5] SKF bearing  \nmaintenance  \nhandbook\n[PDF page 6] 2",
+          "source_text_characters": 405,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 1 (dense, chunk 0)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 1,
+          "chunk_index": 0,
+          "source_text_sent": "[PDF page 1] SKF bearing \nmaintenance \nhandbook\n[PDF page 2] ® SKF, CARB, DURATEMP, HYDROCAM, INSOCOAT, KMT, KMTA, \n LubriLean, RELIABILITY MAINTENANCE INSTITUTE,  \nSensorMount, SPEEDI-SLEEVE, SYSTEM 24, WAVE,  \nVibracon, @ptitude are registered trademarks of the SKF Group.\n™ SKF Explorer is a trademark of the SKF Group.\nEpocast 36 is a registered trademark of H. A. Springer marine + \nindustrie service GmbH, an Illinois Tool Works company\n© SKF Group 2011\nThe contents of this publication are the copyright of the publisher and \nmay not be reproduced (even extracts) unless prior written permission is granted. Every care has been taken to ensure the accuracy of \nthe information contained in this publication but no liability can be \naccepted for any loss or damage whether direct, indirect or consequential arising out of the use of the information contained herein.\nPUB SR/P7 10001/1 EN  ·  September 2011\nISBN 978-91-978966-4-1\nCertain image(s) used under license from Shutterstock.com.",
+          "source_text_characters": 994,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 56 (dense, chunk 130)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 56,
+          "chunk_index": 130,
+          "source_text_sent": "[PDF page 56] For additional information about inspection \ntechniques and corrective maintenance ac -\ntions, refer to the SKF bearing maintenance \nhandbook.\nSKF also recommends monitoring the condition of all bearings on a regular or continuous \nbasis to detect early signs of bearing damage. \nTrending the condition of the bearing makes \nit possible to analyze the root cause of an impending failure, and plan for corrective action. \nTrending can also eliminate unplanned downtime. The most reliable way to do condition \nmonitoring is through vibration analysis.\nVibration analysis\nMany SKF housings are prepared for condition \nmonitoring and are supplied with drilled and \ntapped holes to accommodate sensors. For \nother housings, dimples indicate the position \nwhere sensors can be located. For information \nabout the condition monitoring possibilities for \na particular housing type, refer to the relevant \nproduct chapter.\nSKF has a comprehensive assortment of\n[PDF page 56] a particular housing type, refer to the relevant \nproduct chapter.\nSKF has a comprehensive assortment of \n vibration detection, analysis and diagnostic \nproducts, from light hand-held instruments \nto fully integrated monitoring systems. For \nadd itional information, refer to the product \n information available online at skf.com/cm .\nStorage\nSKF housings, roller bearing units and associated components, including the s",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": true,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 46,
+      "reference_answer": "65% maximum",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 46 (dense, chunk 90)",
+        "[S2] 0901d196803969af_pdf_preview_medium.pdf — PDF page 56 (dense, chunk 130)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 45 (dense, chunk 86)",
+        "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 158 (dense, chunk 610)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.677,
+      "input_tokens": 1792,
+      "output_tokens": 105,
+      "load_seconds": 2.322,
+      "prompt_seconds": 50.768,
+      "generation_seconds": 11.335,
+      "total_seconds": 66.119,
+      "answer": "The maximum recommended relative humidity for storage of elastomer seals is 65%. This is specified in [S1] on page 46, which states: \"Control and limit the relative humidity of the storage area to 65% maximum.\" While [S3] provides additional humidity recommendations for bearings at different temperatures, it does not specify a maximum humidity limit for elastomer seals and instead focuses on bearing storage conditions. Therefore, the specific maximum humidity for elastomer seals is supported only by [S1].",
+      "cited_source_ids": [
+        1,
+        3
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": true,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 46 (dense, chunk 90)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 46,
+          "chunk_index": 90,
+          "source_text_sent": "[PDF page 45] result of ageing, condensation, and separation of \nthe oil and thickener. Therefore, sealed bearings \nshould not be stored for more than three years.\nNOTE:  For small bearings, it is impractical to \nremove the seals, clean the bearing, re-grease it \nand then re-fit the seals. But more importantly, \nby doing this, the seals could be damaged and \ncontaminants could be introduced into the bearings in the process. \nSome larger bearings have seals retained in \nthe outer ring by a circlip. Where necessary, the \nseals can be removed and replaced.\n41\n[PDF page 46] Basics\nStorage of elastomer seals\nStorage conditions\nTo maximize the service life of elastomer seals, \nSKF recommends the following basic housekeeping practices:\n\" Store elastomer seals flat, in a cool, moderately ventilated area, at temperatures  \nbetween 15 and 25 °C (60 and 75 °F).\n\" Control and limit the relative humidity of  \nthe storage area to 65% maximum.\n\" Protect seals from direct sunlight or light with \na high proportion of UV radiation.\n\" Keep seals in their original packages until just \nbefore mounting to prevent degradation of the \nmaterial when subjected to the environment. \nIf the original packages are not available, store \nthem in airtight containers.\n\" Store seals separately from solvents, fuels, \nlubricants and other chemicals that produce \nfumes and vapours.\n\" Store seals made of different ma",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196803969af_pdf_preview_medium.pdf — PDF page 56 (dense, chunk 130)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 56,
+          "chunk_index": 130,
+          "source_text_sent": "[PDF page 56] For additional information about inspection \ntechniques and corrective maintenance ac -\ntions, refer to the SKF bearing maintenance \nhandbook.\nSKF also recommends monitoring the condition of all bearings on a regular or continuous \nbasis to detect early signs of bearing damage. \nTrending the condition of the bearing makes \nit possible to analyze the root cause of an impending failure, and plan for corrective action. \nTrending can also eliminate unplanned downtime. The most reliable way to do condition \nmonitoring is through vibration analysis.\nVibration analysis\nMany SKF housings are prepared for condition \nmonitoring and are supplied with drilled and \ntapped holes to accommodate sensors. For \nother housings, dimples indicate the position \nwhere sensors can be located. For information \nabout the condition monitoring possibilities for \na particular housing type, refer to the relevant \nproduct chapter.\nSKF has a comprehensive assortment of\n[PDF page 56] a particular housing type, refer to the relevant \nproduct chapter.\nSKF has a comprehensive assortment of \n vibration detection, analysis and diagnostic \nproducts, from light hand-held instruments \nto fully integrated monitoring systems. For \nadd itional information, refer to the product \n information available online at skf.com/cm .\nStorage\nSKF housings, roller bearing units and associated components, including the s",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 45 (dense, chunk 86)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 45,
+          "chunk_index": 86,
+          "source_text_sent": "[PDF page 44] shields, but with improved seal performance. \nThey are lubricated for life and should not be \nrelubricated.\nFig. 24\na b c d\ne f g\nFig. 25\na b c\n40\n[PDF page 45] 1\nStorage of bearings, seals and lubricants\nStorage of bearings, seals \nand lubricants\nThe conditions under which bearings, seals and \nlubricants are stored can have an adverse effect \non their performance. Inventory control can also \nplay an important role in performance, particularly if seals and lubricants are involved. Therefore, SKF recommends a <first in, first out= \ninventory policy. \nStorage of bearings, bearing units and \nhousings\nStorage conditions\nTo maximize the service life of bearings, SKF  \nrecommends the following basic housekeeping \npractices:\n\" Store bearings flat, in a vibration-free, dry \narea with a cool, steady temperature. There \nshould not be a draft in the stocking area.\n\" Control and limit the relative humidity of the \nstorage area as follows:\n – 75% at 20 °C (68 °F)\n – 60% at 22 °C (72 °F)\n – 50% at 25 °C (77 °F)\n\" Keep bearings in their original unopened \npackages until immediately prior to mounting, \nto prevent dust and moisture con tam in ation as\n[PDF page 45] \" Keep bearings in their original unopened \npackages until immediately prior to mounting, \nto prevent dust and moisture con tam in ation as \nwell as corrosion of the bearing components.\nNOTE:  Machines on standby should",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 158 (dense, chunk 610)",
+          "method": "dense",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 158,
+          "chunk_index": 610,
+          "source_text_sent": "[PDF page 158] improved small assortment, i.e. RS-design, HNBR \nis colored brown. FKM is available for certain sizes.\nNBR is intended for normal operating temperatures, up to 90 °C, identified by the suffix 2CS or \n2RS HNBR is intended for both normal and high \noperating temperatures, up to 150 °C, identified \nby suffix 2CS5 or 2RS5. FKM is intended for both \nnormal and high operating temperatures, up to \n200 °C, identified by suffix 2CS2 or 2RS2.\nThe new design of small sealed SRB, maintain \nthe sealing capabilities while reducing the friction, \nenabling up to twice the limiting speed or further \nreducing the need for maintenance. The sealed SKF \nExplorer SRB standard assortment is available on \nstock. The new seal design suffix RS is valid for the \nsmall assortment (O.D. to around180 mm), while \nthe remaining assortment keeps the suffix CS.\nSealed bearing\nWarning: \nSKF sealed roller bearings that are fitted with \nfluoro rubber (elastomer) seals (2CS2 and 2RS2)\n[PDF page 158] Sealed bearing\nWarning: \nSKF sealed roller bearings that are fitted with \nfluoro rubber (elastomer) seals (2CS2 and 2RS2) \ncan cause serious bodily injury if used improperly. \nThe seals are suitable for operation up to 392° F \n(200° C). A fluoroelastomer base will resist ignition \nunder any conditions outside special furnace \ncondition, but if exposure to heat (due to fire or \nany other conditions) is ext",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": true,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 46,
+      "reference_answer": "between 15 and 25",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 46 (dense, chunk 90)",
+        "[S2] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 158 (dense, chunk 610)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 47 (dense, chunk 92)",
+        "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 56 (dense, chunk 130)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.393,
+      "input_tokens": 1742,
+      "output_tokens": 106,
+      "load_seconds": 2.569,
+      "prompt_seconds": 49.609,
+      "generation_seconds": 11.195,
+      "total_seconds": 64.785,
+      "answer": "Elastomer seals should be stored at temperatures between 15 and 25 °C (60 and 75 °F) to maximize their service life [S1]. This temperature range is recommended to prevent degradation of the elastomer material due to heat, light, and moisture [S1]. Additionally, seals should be stored in a cool, moderately ventilated area, protected from direct sunlight or UV radiation, and kept in their original packages or airtight containers until just before mounting [S1].",
+      "cited_source_ids": [
+        1
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": true,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 46 (dense, chunk 90)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 46,
+          "chunk_index": 90,
+          "source_text_sent": "[PDF page 45] result of ageing, condensation, and separation of \nthe oil and thickener. Therefore, sealed bearings \nshould not be stored for more than three years.\nNOTE:  For small bearings, it is impractical to \nremove the seals, clean the bearing, re-grease it \nand then re-fit the seals. But more importantly, \nby doing this, the seals could be damaged and \ncontaminants could be introduced into the bearings in the process. \nSome larger bearings have seals retained in \nthe outer ring by a circlip. Where necessary, the \nseals can be removed and replaced.\n41\n[PDF page 46] Basics\nStorage of elastomer seals\nStorage conditions\nTo maximize the service life of elastomer seals, \nSKF recommends the following basic housekeeping practices:\n\" Store elastomer seals flat, in a cool, moderately ventilated area, at temperatures  \nbetween 15 and 25 °C (60 and 75 °F).\n\" Control and limit the relative humidity of  \nthe storage area to 65% maximum.\n\" Protect seals from direct sunlight or light with \na high proportion of UV radiation.\n\" Keep seals in their original packages until just \nbefore mounting to prevent degradation of the \nmaterial when subjected to the environment. \nIf the original packages are not available, store \nthem in airtight containers.\n\" Store seals separately from solvents, fuels, \nlubricants and other chemicals that produce \nfumes and vapours.\n\" Store seals made of different ma",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196807026e8_pdf_preview_medium.pdf — PDF page 158 (dense, chunk 610)",
+          "method": "dense",
+          "filename": "0901d196807026e8_pdf_preview_medium.pdf",
+          "page": 158,
+          "chunk_index": 610,
+          "source_text_sent": "[PDF page 158] improved small assortment, i.e. RS-design, HNBR \nis colored brown. FKM is available for certain sizes.\nNBR is intended for normal operating temperatures, up to 90 °C, identified by the suffix 2CS or \n2RS HNBR is intended for both normal and high \noperating temperatures, up to 150 °C, identified \nby suffix 2CS5 or 2RS5. FKM is intended for both \nnormal and high operating temperatures, up to \n200 °C, identified by suffix 2CS2 or 2RS2.\nThe new design of small sealed SRB, maintain \nthe sealing capabilities while reducing the friction, \nenabling up to twice the limiting speed or further \nreducing the need for maintenance. The sealed SKF \nExplorer SRB standard assortment is available on \nstock. The new seal design suffix RS is valid for the \nsmall assortment (O.D. to around180 mm), while \nthe remaining assortment keeps the suffix CS.\nSealed bearing\nWarning: \nSKF sealed roller bearings that are fitted with \nfluoro rubber (elastomer) seals (2CS2 and 2RS2)\n[PDF page 158] Sealed bearing\nWarning: \nSKF sealed roller bearings that are fitted with \nfluoro rubber (elastomer) seals (2CS2 and 2RS2) \ncan cause serious bodily injury if used improperly. \nThe seals are suitable for operation up to 392° F \n(200° C). A fluoroelastomer base will resist ignition \nunder any conditions outside special furnace \ncondition, but if exposure to heat (due to fire or \nany other conditions) is ext",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 47 (dense, chunk 92)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 47,
+          "chunk_index": 92,
+          "source_text_sent": "[PDF page 46] CAUTION:  Seals should never be hung from \npegs or nails during storage. If stored like this, \nunder stress or load, seals are subject to permanent deformations and cracks.\nShelf life\nNatural and synthetic rubber changes its phys ical \nproperties over time and is affected by air, heat, \nlight, moisture, solvents and certain metals, \nespecially copper and manganese. As a result, \nrubber seals may become unusable due to hardening or softening, peeling, cracks or other  \nsurface damage.\nStorage of lubricants\nStorage conditions\nLubricants are affected by temperature, light, \nwater, moisture and oxygen. Incidental exposure \nto these elements is normally not harmful. However, any exposure hastens the onset of ageing.\n42\n[PDF page 47] 1\nStorage of bearings, seals and lubricants\nTo maximize lubricant shelf life, SKF recommends the following:\n\" Store lubricants in a vibration-free, dry area \nwhere the temperature is below 40 °C (105 °F). \nThis is particularly important for containers \nthat have been opened, as humidity causes \nlubricant degradation and accelerates \noxidation.\n\" Store lubricants indoors on proper storage \nracks. Indoor storage also protects any labelling \non the container.\n\" Store oil drums on their sides to keep contaminants from collecting on the top of the drums.\n\" Keep container lids closed to prevent the entry \nof contaminants.\n\" Label all containers c",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 56 (dense, chunk 130)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 56,
+          "chunk_index": 130,
+          "source_text_sent": "[PDF page 56] For additional information about inspection \ntechniques and corrective maintenance ac -\ntions, refer to the SKF bearing maintenance \nhandbook.\nSKF also recommends monitoring the condition of all bearings on a regular or continuous \nbasis to detect early signs of bearing damage. \nTrending the condition of the bearing makes \nit possible to analyze the root cause of an impending failure, and plan for corrective action. \nTrending can also eliminate unplanned downtime. The most reliable way to do condition \nmonitoring is through vibration analysis.\nVibration analysis\nMany SKF housings are prepared for condition \nmonitoring and are supplied with drilled and \ntapped holes to accommodate sensors. For \nother housings, dimples indicate the position \nwhere sensors can be located. For information \nabout the condition monitoring possibilities for \na particular housing type, refer to the relevant \nproduct chapter.\nSKF has a comprehensive assortment of\n[PDF page 56] a particular housing type, refer to the relevant \nproduct chapter.\nSKF has a comprehensive assortment of \n vibration detection, analysis and diagnostic \nproducts, from light hand-held instruments \nto fully integrated monitoring systems. For \nadd itional information, refer to the product \n information available online at skf.com/cm .\nStorage\nSKF housings, roller bearing units and associated components, including the s",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": true,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 47,
+      "reference_answer": "Store oil drums on their sides",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 47 (dense, chunk 92)",
+        "[S2] 0901d196803969af_pdf_preview_medium.pdf — PDF page 415 (dense, chunk 816)",
+        "[S3] 0901d196803969af_pdf_preview_medium.pdf — PDF page 472 (dense, chunk 944)",
+        "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 473 (dense, chunk 945)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.395,
+      "input_tokens": 1798,
+      "output_tokens": 25,
+      "load_seconds": 2.319,
+      "prompt_seconds": 51.861,
+      "generation_seconds": 2.424,
+      "total_seconds": 58.016,
+      "answer": "Oil drums should be stored on their sides to prevent contaminants from collecting on the top of the drums. [S1]",
+      "cited_source_ids": [
+        1
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 47 (dense, chunk 92)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 47,
+          "chunk_index": 92,
+          "source_text_sent": "[PDF page 46] CAUTION:  Seals should never be hung from \npegs or nails during storage. If stored like this, \nunder stress or load, seals are subject to permanent deformations and cracks.\nShelf life\nNatural and synthetic rubber changes its phys ical \nproperties over time and is affected by air, heat, \nlight, moisture, solvents and certain metals, \nespecially copper and manganese. As a result, \nrubber seals may become unusable due to hardening or softening, peeling, cracks or other  \nsurface damage.\nStorage of lubricants\nStorage conditions\nLubricants are affected by temperature, light, \nwater, moisture and oxygen. Incidental exposure \nto these elements is normally not harmful. However, any exposure hastens the onset of ageing.\n42\n[PDF page 47] 1\nStorage of bearings, seals and lubricants\nTo maximize lubricant shelf life, SKF recommends the following:\n\" Store lubricants in a vibration-free, dry area \nwhere the temperature is below 40 °C (105 °F). \nThis is particularly important for containers \nthat have been opened, as humidity causes \nlubricant degradation and accelerates \noxidation.\n\" Store lubricants indoors on proper storage \nracks. Indoor storage also protects any labelling \non the container.\n\" Store oil drums on their sides to keep contaminants from collecting on the top of the drums.\n\" Keep container lids closed to prevent the entry \nof contaminants.\n\" Label all containers c",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196803969af_pdf_preview_medium.pdf — PDF page 415 (dense, chunk 816)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 415,
+          "chunk_index": 816,
+          "source_text_sent": "[PDF page 414] († fig. 11). \nWhen bearings mounted on an adapter \nsleeve have to be relubricated from the side, \nthe grease should be introduced from the side \nopposite the lock nut.\nWhen bearings mounted at the end of a \nshaft have to be relubricated from the side, the \ngrease should be applied at the point closest to \nthe end plug.\nFig. 8\nFig. 9\nFig. 10\n410\n[PDF page 415] Lubrication\nFig. 11 Oil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre \nof the lowermost rolling element when the \nbearing is stationary. Values for the oil level \nare listed in tables 9 and table 10 \n(† page 412). For higher speeds, the level \nshould be slightly lower to reduce the effects \nof lubricant churning – about 1/8 in. above the \ncorner of the outer ring raceway of the bearing. For additional information contact the SKF \napplication engineering service.\nAn oil sight glass should be used to monitor \nthe oil level during operation. It can be mounted \nto one of the drain holes in the housing base. \nThe static oil level should be marked on the \nsight glass during installation and a running \nlevel should be marked immediately after \nstart-up. Depending on the type of bearing \nand the speed and direction of rotation, the \nrunning level will either rise or fall from the \nstatic level.\nTable 9\nOil level for SAW housings \nHousing series Oil level 1)\n[PDF page 415] running le",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196803969af_pdf_preview_medium.pdf — PDF page 472 (dense, chunk 944)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 472,
+          "chunk_index": 944,
+          "source_text_sent": "[PDF page 472] Split pillow blocks SDAF series including the extended range (inch dime nsions)\nRelubrication\nAll SDAF housings have one drilled and \ntapped lubrication hole in the centre of the cap \n(† fig. 7). The hole is plugged on delivery. \nAll housing bases are equipped with a drain \nplug on each side to purge or drain old lubricant \nor to serve as an outlet for circulating oil († \nfig. 8). The sump in the housing base is large \nenough to accommodate a sufficient quantity \nof lubricant to provide reliable long-term \noperation.\nRelubrication via the outer ring\nThe hole in the centre of the cap should be \nused to relubricate spherical roller bearings \nwith a relubrication feature (a lubrication \ngroove and holes in the outer ring) († fig. 9). \nWhen applying grease via the relubrication \nfeature, the shaft should be rotating.\nOil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre of \nthe lowermost rolling element when the bear-\n[PDF page 472] Oil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre of \nthe lowermost rolling element when the bearing is stationary. For more information about \noil levels, contact the SKF application engineering service. For higher speeds, the level \nshould be slightly lower to reduce the effects \nof lubricant churning – about 1/8 inch above \nthe corner of the outer ring raceway of the \nbear",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 473 (dense, chunk 945)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 473,
+          "chunk_index": 945,
+          "source_text_sent": "[PDF page 472] Oil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre of \nthe lowermost rolling element when the bearing is stationary. For more information about \noil levels, contact the SKF application engineering service. For higher speeds, the level \nshould be slightly lower to reduce the effects \nof lubricant churning – about 1/8 inch above \nthe corner of the outer ring raceway of the \nbearing. \nAn oil sight glass should be used to monitor \nthe oil level during operation. It can be mounted \ninto one of the drain holes in the housing base. \nThe static oil level should be marked on the \nsight glass prior to operation and a running \nlevel should be marked after start up. Depending on the type of bearing and the speed and \ndirection of rotation, the running level will \neither rise or fall from the static level. \nFig. 9\nFig. 8\nFig. 7\n468\n[PDF page 473] Lubrication\nCirculating oil lubrication system\nWhen using a circulating oil lubrication system with any SDAF housing, oil is introduced \nthrough the inlet holes in the housing cap and \ndrained from one or both sides of the base. \nDrains should lead downward immediately \noutside of the housing to prevent oil from \naccumulating in the housing. Too high an oil \nlevel can result in higher operating temperatures due to churning of the lubricant. The \ndrain pipes must be adequately sized and \narranged to al",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 185,
+      "reference_answer": "contaminated with water",
+      "source_count": 4,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 185 (dense, chunk 381)",
+        "[S2] 0901d196803969af_pdf_preview_medium.pdf — PDF page 472 (dense, chunk 944)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 207 (dense, chunk 445)",
+        "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 415 (dense, chunk 816)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.4,
+      "input_tokens": 1818,
+      "output_tokens": 15,
+      "load_seconds": 2.305,
+      "prompt_seconds": 52.248,
+      "generation_seconds": 1.434,
+      "total_seconds": 57.404,
+      "answer": "Cloudy lubricating oil usually indicates contamination with water [S1].",
+      "cited_source_ids": [
+        1
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": false,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 185 (dense, chunk 381)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 185,
+          "chunk_index": 381,
+          "source_text_sent": "[PDF page 184] (RMI) offers a comprehensive range of training courses in lubrication († Training, starting on page 326). Contact your local SKF \nrepresentative for additional information, or \nvisit www. skf.com/services.\n180\n[PDF page 185] 7\nIntroduction\nInspection, handling and disposal of \nlubricants\nInspection of lubricants\nRegardless of the date of manufacture, greases \nand oils should be checked visually prior to use.\nFor grease, check for abnormal oil separation \nand any signs of mildew, water or discolouration.\nFor oil, check for any water or discolouration. If \nthe oil looks cloudy, it usually means it is contaminated with water. \nNOTE:  When visually inspecting grease, keep in \nmind that some oil separation is normal.\nRecommended lubricant handling practices\nProper lubricant handling procedures are very \nimportant. SKF recommends that you do the \nfollowing: \n\" Wipe the edges of lubricant containers before \nopening them to prevent the entry of \ncontaminants.\n\" Use clean containers when dispensing \nlubricants.\n\" Use professional tools.\nCAUTION:  Direct contact with petroleum  \nproducts may cause allergic reactions! Read  \nthe material safety datasheets before handling\n[PDF page 185] CAUTION:  Direct contact with petroleum  \nproducts may cause allergic reactions! Read  \nthe material safety datasheets before handling \nlubricants and use protective gloves at all times.\nMate",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196803969af_pdf_preview_medium.pdf — PDF page 472 (dense, chunk 944)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 472,
+          "chunk_index": 944,
+          "source_text_sent": "[PDF page 472] Split pillow blocks SDAF series including the extended range (inch dime nsions)\nRelubrication\nAll SDAF housings have one drilled and \ntapped lubrication hole in the centre of the cap \n(† fig. 7). The hole is plugged on delivery. \nAll housing bases are equipped with a drain \nplug on each side to purge or drain old lubricant \nor to serve as an outlet for circulating oil († \nfig. 8). The sump in the housing base is large \nenough to accommodate a sufficient quantity \nof lubricant to provide reliable long-term \noperation.\nRelubrication via the outer ring\nThe hole in the centre of the cap should be \nused to relubricate spherical roller bearings \nwith a relubrication feature (a lubrication \ngroove and holes in the outer ring) († fig. 9). \nWhen applying grease via the relubrication \nfeature, the shaft should be rotating.\nOil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre of \nthe lowermost rolling element when the bear-\n[PDF page 472] Oil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre of \nthe lowermost rolling element when the bearing is stationary. For more information about \noil levels, contact the SKF application engineering service. For higher speeds, the level \nshould be slightly lower to reduce the effects \nof lubricant churning – about 1/8 inch above \nthe corner of the outer ring raceway of the \nbear",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 207 (dense, chunk 445)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 207,
+          "chunk_index": 445,
+          "source_text_sent": "[PDF page 206] \" Grease containing sulphur EP additives may \nattack brass cages above 100 °C (210 °F).\n\" Grease based on an ester oil is not compatible \nwith seals made from acrylic rubber (ACM).\nCompatibility between greases and SKF \nbearing preservatives\nSKF bearings are treated with a petroleum based \npreservative that is compatible with the majority \nof bearing greases. However, the preservative is \nnot compatible with synthetic fluor inated oil \nbased greases with a PTFE thickener such as \nSKF LGET 2. With such greases, it is  important to \nwash and dry the bearings carefully before \napplying this grease.\n202\n[PDF page 207] 7\nOil lubrication\nWhat is in an oil?\nLubricating oil consists of base oil mixed with \nadditives.\nBase oil\nThe base oil makes up approximately 95% of \nlubricating oil and is classified into three groups:\n\" mineral\n\" synthetic\n\" natural\nMineral base oils are petroleum-based products. \nThese oils are generally preferred for rolling \nbearing lubrication. \nSynthetic base oils are generally considered \nfor bearing lubrication under special operating \nconditions, e.g. at very low or very high operating \ntemperatures. The term synthetic oil covers a \nwide range of different base stocks including  \npolyalphaolefins (PAO), polyalkyleneglycols (PAG) \nand esters.\nNatural base oils, i.e. animal and vegetable \noils, are not normally used for rolling bearings \nbecause",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 4,
+          "legend": "[S4] 0901d196803969af_pdf_preview_medium.pdf — PDF page 415 (dense, chunk 816)",
+          "method": "dense",
+          "filename": "0901d196803969af_pdf_preview_medium.pdf",
+          "page": 415,
+          "chunk_index": 816,
+          "source_text_sent": "[PDF page 414] († fig. 11). \nWhen bearings mounted on an adapter \nsleeve have to be relubricated from the side, \nthe grease should be introduced from the side \nopposite the lock nut.\nWhen bearings mounted at the end of a \nshaft have to be relubricated from the side, the \ngrease should be applied at the point closest to \nthe end plug.\nFig. 8\nFig. 9\nFig. 10\n410\n[PDF page 415] Lubrication\nFig. 11 Oil lubrication\nOil bath lubrication\nThe level of oil should be at about the centre \nof the lowermost rolling element when the \nbearing is stationary. Values for the oil level \nare listed in tables 9 and table 10 \n(† page 412). For higher speeds, the level \nshould be slightly lower to reduce the effects \nof lubricant churning – about 1/8 in. above the \ncorner of the outer ring raceway of the bearing. For additional information contact the SKF \napplication engineering service.\nAn oil sight glass should be used to monitor \nthe oil level during operation. It can be mounted \nto one of the drain holes in the housing base. \nThe static oil level should be marked on the \nsight glass during installation and a running \nlevel should be marked immediately after \nstart-up. Depending on the type of bearing \nand the speed and direction of rotation, the \nrunning level will either rise or fall from the \nstatic level.\nTable 9\nOil level for SAW housings \nHousing series Oil level 1)\n[PDF page 415] running le",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": false,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 190,
+      "reference_answer": "start operating without difficulty",
+      "source_count": 2,
+      "source_list": [
+        "[S1] 0901d196802809de_pdf_preview_medium.pdf — PDF page 119 (dense, chunk 306)",
+        "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 190 (dense, chunk 397)"
+      ],
+      "reference_source_ids": [
+        2
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.393,
+      "input_tokens": 1183,
+      "output_tokens": 104,
+      "load_seconds": 2.305,
+      "prompt_seconds": 31.925,
+      "generation_seconds": 8.828,
+      "total_seconds": 44.465,
+      "answer": "The SKF grease low temperature limit (LTL) is defined as the lowest temperature at which grease will enable a bearing to start operating without difficulty. This limit is largely determined by the type of base oil and its viscosity [S2]. The LTL is determined by the low temperature frictional torque test according to ASTM D1478 or IP 186, at which the starting torque equals 1000 Nmm and the running torque is 100 Nmm [S1].",
+      "cited_source_ids": [
+        1,
+        2
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": true,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196802809de_pdf_preview_medium.pdf — PDF page 119 (dense, chunk 306)",
+          "method": "dense",
+          "filename": "0901d196802809de_pdf_preview_medium.pdf",
+          "page": 119,
+          "chunk_index": 306,
+          "source_text_sent": "[PDF page 119] For applications where water or condensation is present, the rating should be 0-0. \nThe SKF traffic light concept \nfor grease temperature \nperformance\nThe temperature range over which a grease \ncan be used depends mainly on the type of \nbase oil, thickener and additives. The relevant temperature limits are schematically \nillustrated in diagram 4 in the form of a \ndouble traffic light, with additional details \nprovided in diagram 5.\n• The low temperature limit (L TL) is determined by the low temperature frictional \ntorque test according to ASTM D1478 or \nIP 186. The L TL is determined by the temperature at which the starting torque is \nequal to 1 000 Nmm and the running \ntorque is 100 Nmm.\n• The high temperature limit (HTL) is the \ntemperature at which a grease loses its \nconsistency and becomes a fluid. It is \ndetermined using the dropping point \n(ISO 2176).\nDiagram 4\nThe SKF traffic light concept\nDiagram 5\nSKF traffic light concept – SKF greases1)\n[PDF page 119] determined using the dropping point \n(ISO 2176).\nDiagram 4\nThe SKF traffic light concept\nDiagram 5\nSKF traffic light concept – SKF greases1)\n1) The low temperature performance limits (L TPL) are valid for roller bearings.  \nL TPL values for ball bearings are approx. 20 °C (35 °F) lower.\nLT L HTL L TPL HTPL\n← Do not use\nTemperature →\n← Unreliable performance (use only for short periods)\n← Reliable perform",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 190 (dense, chunk 397)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 190,
+          "chunk_index": 397,
+          "source_text_sent": "[PDF page 190] Lubrication\nTable 4\nBearing speeds for standard bearings (grease datasheets)\nSpeed description Bearing speed factor A\nfor\nRadial ball bearings Cylindrical roller bearings T apered roller bearings\nSpherical roller bearings\nCARB toroidal roller bearings\n3 mm/min\nVery low (VL) 3 < 30 000 < 30 000\nLow (L) < 100 000 < 75 000 < 75 000\nModerate (M) < 300 000 < 270 000 < 210 000\nHigh (H) < 500 000 g 270 000 g 210 000\nVery high (VH) < 700 000 3 3\nExtremely high (EH) g 700 000 3 3\n \nOperating temperature range – The SKF traffic light \nconcept\nThe temperature range for greases is divided by \nfour temperature limits into five zones:\n\" low temperature limit (L TL)\n\" low temperature performance limit (L TPL)\n\" high temperature performance limit (HTPL)\n\" high temperature limit (HTL)\nSKF illustrates this schematically in the form of a \n<double traffic light= († fig. 1). \nThe low temperature limit (L TL) is the lowest \ntemperature at which grease will enable a bear-\n[PDF page 190] <double traffic light= († fig. 1). \nThe low temperature limit (L TL) is the lowest \ntemperature at which grease will enable a bearing to start operating without difficulty. The L TL is \nlargely determined by the type of base oil and its \nviscosity.\nThe high temperature limit (HTL) is established by the grease9s dropping point, i.e. the \ntemperature when grease becomes a fluid.\nSKF does not recommend sta",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        }
+      ],
+      "reference_page_selected_ids": [
+        2
+      ],
+      "reference_answer_in_sent_source_ids": [
+        2
+      ],
+      "reference_answer_in_neighbor_ids": [
+        2
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": true,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    },
+    {
+      "test_id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "reference_file": "0901d196808383d3_pdf_preview_medium.pdf",
+      "reference_page": 218,
+      "reference_answer": "There is no reuse of lubricant",
+      "source_count": 3,
+      "source_list": [
+        "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 218 (dense, chunk 479)",
+        "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 183 (dense, chunk 376)",
+        "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 217 (dense, chunk 475)"
+      ],
+      "reference_source_ids": [
+        1
+      ],
+      "reference_in_selected_sources": true,
+      "retrieval_seconds": 1.402,
+      "input_tokens": 1710,
+      "output_tokens": 142,
+      "load_seconds": 2.317,
+      "prompt_seconds": 48.906,
+      "generation_seconds": 14.093,
+      "total_seconds": 66.733,
+      "answer": "In total loss lubrication systems, there is no reuse of lubricant [S1]. The lubricant is delivered in the amount needed to build up an adequate lubricant film, and it is not recovered or recirculated after use [S1]. As a result, the lubricant is entirely consumed during the lubrication cycle and is not returned to the system for reuse [S1]. This system does not allow for heat dissipation, as there is no circulation or retention of lubricant [S1]. Minimal quantity lubrication (MQL), a form of total loss lubrication, uses extremely small quantities of oil, often in aerosol form, to achieve effective lubrication [S1].",
+      "cited_source_ids": [
+        1
+      ],
+      "invalid_citation_ids": [],
+      "has_valid_citation": true,
+      "cites_reference_source": true,
+      "literal_reference_match": true,
+      "done_reason": "stop",
+      "error": "",
+      "manual_correctness": "PENDING",
+      "manual_citation_support": "PENDING",
+      "source_excerpts": [
+        {
+          "source_id": 1,
+          "legend": "[S1] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 218 (dense, chunk 479)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 218,
+          "chunk_index": 479,
+          "source_text_sent": "[PDF page 217] quantity\n\" the geometry and size of the lubrication \nsystem\n\" the monitoring requirements\nSKF offers comprehensive and state-of-the-art \nlubrication systems and integrated solutions that \ncombine SKF9s tribology knowledge 3 the combination of friction, wear and lubrication sciences \n3 and experience in bearings, seals and condition \nmonitoring.\nFor additional information about  SKF \n Centralized Lubrication Systems, visit \nwww.skf.com/lubrication. For technical support \nabout specific requirements, contact your local \nSKF representative.\n213\n[PDF page 218] Lubrication\nTotal loss lubrication systems \nIn total loss lubrication systems:\n\" There is no reuse of lubricant.\n\" Friction points are supplied with fresh  \nlubricant during the lubrication cycle.\n\" The quantity of lubricant delivered is the \namount needed to build up an adequate  \nlubricant film.\n\" There is no heat dissipation.\nMost applications with centralized lubrication \nsystems deal with the lubrication of moving \nparts, e.g. bearings and gears. \nMinimal quantity lubrication (MQL) is a special \nform of total loss lubrication. These systems deal \nwith the lubrication of machining pro cesses, \nspraying or wetting of surfaces. With minimal \nquantity lubrication, it is possible to achieve \neffective lubrication with extremely small quantities of oil from an aerosol.\nTable 18\nComparison of centralized grease a",
+          "source_text_characters": 1400,
+          "is_reference_page": true,
+          "reference_page_in_neighbor_window": true,
+          "reference_answer_in_neighbor_window": true,
+          "reference_answer_in_sent_text": true
+        },
+        {
+          "source_id": 2,
+          "legend": "[S2] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 183 (dense, chunk 376)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 183,
+          "chunk_index": 376,
+          "source_text_sent": "[PDF page 183] How to select a suitable oil . . . . . . . . . . . . . . . 203\nOil selection process . . . . . . . . . . . . . . . . . . 204\nAdditional oil selection tools . . . . . . . . . . . . 207\nOil lubrication systems . . . . . . . . . . . . . . . . . . 207\nTypes of oil lubrication systems . . . . . . . . . 207\nMaintaining oil lubrication systems . . . . . . 207\nChain oils . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 209\nOil compatibility. . . . . . . . . . . . . . . . . . . . . . . . 210\nOil analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . 210\nOil sampling . . . . . . . . . . . . . . . . . . . . . . . . 210\nContamination and filtering . . . . . . . . . . . . 211\nSKF oil lubrication products . . . . . . . . . . . . . . 212\nCentralized lubrication systems . . . . . . . . . 213\nSelecting the appropriate lubricant . . . . . . . . 213\nTypes of centralized lubrication  \nsystems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 213\n[PDF page 183] Types of centralized lubrication  \nsystems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 213\nTotal loss lubrication systems . . . . . . . . . . . 214\nCirculating lubrication systems . . . . . . . . . 214\n179\n[PDF page 184] Lubrication\nIntroduction\nTo optimize the service life of a bearing arrangement, the correct amount of an appropriate \nlubricant must be delivered at the proper time. ",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        },
+        {
+          "source_id": 3,
+          "legend": "[S3] 0901d196808383d3_pdf_preview_medium.pdf — PDF page 217 (dense, chunk 475)",
+          "method": "dense",
+          "filename": "0901d196808383d3_pdf_preview_medium.pdf",
+          "page": 217,
+          "chunk_index": 475,
+          "source_text_sent": "[PDF page 216] removal is recommended.\nGaseous contaminants\nAir or gas contamination reduces oil viscosity and \nincreases foaming. Foaming may lead to a loss of \noil.\nSKF oil lubrication products\nSKF offers a wide assortment of products for oil \nmanagement and maintenance of oil lubrication \nsystems († Appendix L, starting on page 420). \nFor add itional infor mation, visit \nwww.mapro.skf.com and \nwww.skf.com/lubrication.\nTable 17\nISO contamination classification\nNumber of particles per millilitre oil Scale number\nover incl. 3\n10 000 20 000 21\n5 000 10 000 20\n2 500 5 000 19\n1 300 2 500 18\n640 1 300 17\n320 640 16\n160 320 15\n80 160 14\n40 80 13\n20 40 12\n10 20 11\n5 10 10\n212\n[PDF page 217] 7\nCentralized lubrication systems\nCentralized lubrication \nsystems\nCentralized lubrication systems feed lubricant \nfrom a central reservoir to the points on a \nmachine where friction occurs. The lubricant is \nsupplied as often as necessary and in the correct \nquantity. Oil and grease with NLGI grades up to 2 \ncan normally be used. Since pumpability is one of \nthe deciding factors, greases with low NLGI \ngrades are often used.\nNOTE:  Maintenance for centralized lubrication \nsystems is typically limited to refilling the lubricant reservoir and occasionally inspecting the \nconnection points for oil leaks. However, always \nfollow the maintenance instructions supplied \nwith the equipment.\nSelecting the",
+          "source_text_characters": 1400,
+          "is_reference_page": false,
+          "reference_page_in_neighbor_window": false,
+          "reference_answer_in_neighbor_window": false,
+          "reference_answer_in_sent_text": false
+        }
+      ],
+      "reference_page_selected_ids": [
+        1
+      ],
+      "reference_answer_in_sent_source_ids": [
+        1
+      ],
+      "reference_answer_in_neighbor_ids": [
+        1
+      ],
+      "cites_literal_reference_in_sent_text": true,
+      "answer_phrase_in_generated_answer": true,
+      "reconstruction_complete": true,
+      "audit_status": "REFERENCE_TEXT_IN_MODEL_CONTEXT",
+      "manual_answer_correctness": "PENDING",
+      "manual_claim_citation_support": "PENDING",
+      "audit_note": "Exact-phrase matches are conservative. Other SKF passages can be equivalent; citation-id validity and quoted wording do not prove factual support."
+    }
+  ]
+}

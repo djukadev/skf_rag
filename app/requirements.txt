@@ -1,0 +1,9 @@
+qdrant-client
+ollama
+pypdf
+fonttools
+langchain-text-splitters
+numpy
+rank-bm25
+pdfplumber
+markdown-it-py

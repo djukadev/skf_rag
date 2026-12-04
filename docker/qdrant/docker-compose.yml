@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: qdrant_local_rag
+    ports:
+      - "6333:6333" # HTTP API port (koristićete ga u Pythonu)
+      - "6334:6334" # gRPC port (za brzu komunikaciju)
+    volumes:
+      # Mapiranje foldera na hostu za trajno čuvanje podataka
+      - ./qdrant_storage:/qdrant/storage:z
+    restart: always
+    environment:
+      - QDRANT__SERVICE__AMQP_URL=
+

@@ -1,0 +1,71 @@
+test_id,question,method,rank,recall_5,mrr_10,dense_seconds,bm25_seconds
+T01,What does the C3 suffix mean in an SKF bearing designation?,dense,3,1,0.3333333333333333,3.7949,0.0547
+T01,What does the C3 suffix mean in an SKF bearing designation?,bm25_original,,0,0.0,3.7949,0.0547
+T01,What does the C3 suffix mean in an SKF bearing designation?,bm25_filtered,,0,0.0,3.7949,0.0547
+T01,What does the C3 suffix mean in an SKF bearing designation?,rrf_original,8,0,0.125,3.7949,0.0547
+T01,What does the C3 suffix mean in an SKF bearing designation?,rrf_filtered,7,0,0.14285714285714285,3.7949,0.0547
+T02,What does the C2 clearance suffix indicate?,dense,1,1,1.0,0.551,0.072
+T02,What does the C2 clearance suffix indicate?,bm25_original,4,1,0.25,0.551,0.072
+T02,What does the C2 clearance suffix indicate?,bm25_filtered,2,1,0.5,0.551,0.072
+T02,What does the C2 clearance suffix indicate?,rrf_original,3,1,0.3333333333333333,0.551,0.072
+T02,What does the C2 clearance suffix indicate?,rrf_filtered,2,1,0.5,0.551,0.072
+T03,What does the C4 clearance suffix indicate?,dense,2,1,0.5,0.7393,0.0409
+T03,What does the C4 clearance suffix indicate?,bm25_original,4,1,0.25,0.7393,0.0409
+T03,What does the C4 clearance suffix indicate?,bm25_filtered,2,1,0.5,0.7393,0.0409
+T03,What does the C4 clearance suffix indicate?,rrf_original,2,1,0.5,0.7393,0.0409
+T03,What does the C4 clearance suffix indicate?,rrf_filtered,2,1,0.5,0.7393,0.0409
+T04,What does the K30 designation suffix indicate for a bearing?,dense,,0,0.0,0.6538,0.0437
+T04,What does the K30 designation suffix indicate for a bearing?,bm25_original,,0,0.0,0.6538,0.0437
+T04,What does the K30 designation suffix indicate for a bearing?,bm25_filtered,,0,0.0,0.6538,0.0437
+T04,What does the K30 designation suffix indicate for a bearing?,rrf_original,,0,0.0,0.6538,0.0437
+T04,What does the K30 designation suffix indicate for a bearing?,rrf_filtered,,0,0.0,0.6538,0.0437
+T05,What does the 2RS1 bearing designation suffix indicate?,dense,5,1,0.2,0.5737,0.052
+T05,What does the 2RS1 bearing designation suffix indicate?,bm25_original,,0,0.0,0.5737,0.052
+T05,What does the 2RS1 bearing designation suffix indicate?,bm25_filtered,,0,0.0,0.5737,0.052
+T05,What does the 2RS1 bearing designation suffix indicate?,rrf_original,,0,0.0,0.5737,0.052
+T05,What does the 2RS1 bearing designation suffix indicate?,rrf_filtered,,0,0.0,0.5737,0.052
+T06,What is the purpose of external dynamic seals in bearing arrangements?,dense,1,1,1.0,0.8798,0.1261
+T06,What is the purpose of external dynamic seals in bearing arrangements?,bm25_original,1,1,1.0,0.8798,0.1261
+T06,What is the purpose of external dynamic seals in bearing arrangements?,bm25_filtered,1,1,1.0,0.8798,0.1261
+T06,What is the purpose of external dynamic seals in bearing arrangements?,rrf_original,1,1,1.0,0.8798,0.1261
+T06,What is the purpose of external dynamic seals in bearing arrangements?,rrf_filtered,1,1,1.0,0.8798,0.1261
+T07,How should rolling bearings be stored before mounting to prevent corrosion?,dense,1,1,1.0,1.0094,0.0526
+T07,How should rolling bearings be stored before mounting to prevent corrosion?,bm25_original,1,1,1.0,1.0094,0.0526
+T07,How should rolling bearings be stored before mounting to prevent corrosion?,bm25_filtered,1,1,1.0,1.0094,0.0526
+T07,How should rolling bearings be stored before mounting to prevent corrosion?,rrf_original,1,1,1.0,1.0094,0.0526
+T07,How should rolling bearings be stored before mounting to prevent corrosion?,rrf_filtered,1,1,1.0,1.0094,0.0526
+T08,What inventory rotation policy does SKF recommend for stored bearings and lubricants?,dense,1,1,1.0,1.024,0.1064
+T08,What inventory rotation policy does SKF recommend for stored bearings and lubricants?,bm25_original,1,1,1.0,1.024,0.1064
+T08,What inventory rotation policy does SKF recommend for stored bearings and lubricants?,bm25_filtered,1,1,1.0,1.024,0.1064
+T08,What inventory rotation policy does SKF recommend for stored bearings and lubricants?,rrf_original,1,1,1.0,1.024,0.1064
+T08,What inventory rotation policy does SKF recommend for stored bearings and lubricants?,rrf_filtered,1,1,1.0,1.024,0.1064
+T09,What is the maximum recommended relative humidity for storage of elastomer seals?,dense,1,1,1.0,1.3257,0.1225
+T09,What is the maximum recommended relative humidity for storage of elastomer seals?,bm25_original,1,1,1.0,1.3257,0.1225
+T09,What is the maximum recommended relative humidity for storage of elastomer seals?,bm25_filtered,1,1,1.0,1.3257,0.1225
+T09,What is the maximum recommended relative humidity for storage of elastomer seals?,rrf_original,1,1,1.0,1.3257,0.1225
+T09,What is the maximum recommended relative humidity for storage of elastomer seals?,rrf_filtered,1,1,1.0,1.3257,0.1225
+T10,At what temperature should elastomer seals be stored?,dense,1,1,1.0,0.7746,0.0448
+T10,At what temperature should elastomer seals be stored?,bm25_original,1,1,1.0,0.7746,0.0448
+T10,At what temperature should elastomer seals be stored?,bm25_filtered,1,1,1.0,0.7746,0.0448
+T10,At what temperature should elastomer seals be stored?,rrf_original,1,1,1.0,0.7746,0.0448
+T10,At what temperature should elastomer seals be stored?,rrf_filtered,1,1,1.0,0.7746,0.0448
+T11,How should oil drums be positioned during lubricant storage?,dense,1,1,1.0,1.6083,0.0522
+T11,How should oil drums be positioned during lubricant storage?,bm25_original,1,1,1.0,1.6083,0.0522
+T11,How should oil drums be positioned during lubricant storage?,bm25_filtered,1,1,1.0,1.6083,0.0522
+T11,How should oil drums be positioned during lubricant storage?,rrf_original,1,1,1.0,1.6083,0.0522
+T11,How should oil drums be positioned during lubricant storage?,rrf_filtered,1,1,1.0,1.6083,0.0522
+T12,What does cloudy lubricating oil usually indicate?,dense,1,1,1.0,0.511,0.0717
+T12,What does cloudy lubricating oil usually indicate?,bm25_original,2,1,0.5,0.511,0.0717
+T12,What does cloudy lubricating oil usually indicate?,bm25_filtered,1,1,1.0,0.511,0.0717
+T12,What does cloudy lubricating oil usually indicate?,rrf_original,1,1,1.0,0.511,0.0717
+T12,What does cloudy lubricating oil usually indicate?,rrf_filtered,1,1,1.0,0.511,0.0717
+T13,What is the SKF grease low temperature limit LTL?,dense,2,1,0.5,0.5337,0.043
+T13,What is the SKF grease low temperature limit LTL?,bm25_original,2,1,0.5,0.5337,0.043
+T13,What is the SKF grease low temperature limit LTL?,bm25_filtered,3,1,0.3333333333333333,0.5337,0.043
+T13,What is the SKF grease low temperature limit LTL?,rrf_original,1,1,1.0,0.5337,0.043
+T13,What is the SKF grease low temperature limit LTL?,rrf_filtered,1,1,1.0,0.5337,0.043
+T14,What happens to lubricant in total loss lubrication systems?,dense,1,1,1.0,0.5846,0.0825
+T14,What happens to lubricant in total loss lubrication systems?,bm25_original,1,1,1.0,0.5846,0.0825
+T14,What happens to lubricant in total loss lubrication systems?,bm25_filtered,1,1,1.0,0.5846,0.0825
+T14,What happens to lubricant in total loss lubrication systems?,rrf_original,1,1,1.0,0.5846,0.0825
+T14,What happens to lubricant in total loss lubrication systems?,rrf_filtered,1,1,1.0,0.5846,0.0825

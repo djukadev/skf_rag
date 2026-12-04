@@ -1,0 +1,813 @@
+{
+  "notes": "Starter evaluation; tests focused on one SKF handbook. A hit requires matching reference page and answer fragment in ±1 chunk.",
+  "test_cases": [
+    {
+      "id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "page": 28,
+      "answer": "C3 Bearing internal clearance greater than Normal (CN)"
+    },
+    {
+      "id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "page": 28,
+      "answer": "C2 Bearing internal clearance smaller than Normal (CN)"
+    },
+    {
+      "id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "page": 28,
+      "answer": "C4 Bearing internal clearance greater than C3"
+    },
+    {
+      "id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "page": 28,
+      "answer": "K30 Tapered bore, taper 1:30"
+    },
+    {
+      "id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "page": 29,
+      "answer": "2RS1 RS1 contact seal on both sides of the bearing"
+    },
+    {
+      "id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "page": 43,
+      "answer": "keep lubricant in and contaminants out"
+    },
+    {
+      "id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "page": 45,
+      "answer": "Keep bearings in their original unopened packages"
+    },
+    {
+      "id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "page": 45,
+      "answer": "first in, first out"
+    },
+    {
+      "id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "page": 46,
+      "answer": "65% maximum"
+    },
+    {
+      "id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "page": 46,
+      "answer": "between 15 and 25"
+    },
+    {
+      "id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "page": 47,
+      "answer": "Store oil drums on their sides"
+    },
+    {
+      "id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "page": 185,
+      "answer": "contaminated with water"
+    },
+    {
+      "id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "page": 190,
+      "answer": "start operating without difficulty"
+    },
+    {
+      "id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "page": 218,
+      "answer": "There is no reuse of lubricant"
+    }
+  ],
+  "summary": {
+    "dense": {
+      "recall_at_5": 0.8571,
+      "mrr_at_10": 0.681
+    },
+    "bm25_original": {
+      "recall_at_5": 0.7143,
+      "mrr_at_10": 0.5714
+    },
+    "bm25_filtered": {
+      "recall_at_5": 0.7143,
+      "mrr_at_10": 0.5952
+    },
+    "rrf_original": {
+      "recall_at_5": 0.7143,
+      "mrr_at_10": 0.6399
+    },
+    "rrf_filtered": {
+      "recall_at_5": 0.7143,
+      "mrr_at_10": 0.6531
+    }
+  },
+  "results": [
+    {
+      "test_id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "method": "dense",
+      "rank": 3,
+      "recall_5": 1,
+      "mrr_10": 0.3333333333333333,
+      "dense_seconds": 6.1714,
+      "bm25_seconds": 0.0793
+    },
+    {
+      "test_id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "method": "bm25_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 6.1714,
+      "bm25_seconds": 0.0793
+    },
+    {
+      "test_id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "method": "bm25_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 6.1714,
+      "bm25_seconds": 0.0793
+    },
+    {
+      "test_id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "method": "rrf_original",
+      "rank": 8,
+      "recall_5": 0,
+      "mrr_10": 0.125,
+      "dense_seconds": 6.1714,
+      "bm25_seconds": 0.0793
+    },
+    {
+      "test_id": "T01",
+      "question": "What does the C3 suffix mean in an SKF bearing designation?",
+      "method": "rrf_filtered",
+      "rank": 7,
+      "recall_5": 0,
+      "mrr_10": 0.14285714285714285,
+      "dense_seconds": 6.1714,
+      "bm25_seconds": 0.0793
+    },
+    {
+      "test_id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.6497,
+      "bm25_seconds": 0.0396
+    },
+    {
+      "test_id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "method": "bm25_original",
+      "rank": 4,
+      "recall_5": 1,
+      "mrr_10": 0.25,
+      "dense_seconds": 0.6497,
+      "bm25_seconds": 0.0396
+    },
+    {
+      "test_id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "method": "bm25_filtered",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.6497,
+      "bm25_seconds": 0.0396
+    },
+    {
+      "test_id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "method": "rrf_original",
+      "rank": 3,
+      "recall_5": 1,
+      "mrr_10": 0.3333333333333333,
+      "dense_seconds": 0.6497,
+      "bm25_seconds": 0.0396
+    },
+    {
+      "test_id": "T02",
+      "question": "What does the C2 clearance suffix indicate?",
+      "method": "rrf_filtered",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.6497,
+      "bm25_seconds": 0.0396
+    },
+    {
+      "test_id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "method": "dense",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.6708,
+      "bm25_seconds": 0.0389
+    },
+    {
+      "test_id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "method": "bm25_original",
+      "rank": 4,
+      "recall_5": 1,
+      "mrr_10": 0.25,
+      "dense_seconds": 0.6708,
+      "bm25_seconds": 0.0389
+    },
+    {
+      "test_id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "method": "bm25_filtered",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.6708,
+      "bm25_seconds": 0.0389
+    },
+    {
+      "test_id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "method": "rrf_original",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.6708,
+      "bm25_seconds": 0.0389
+    },
+    {
+      "test_id": "T03",
+      "question": "What does the C4 clearance suffix indicate?",
+      "method": "rrf_filtered",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.6708,
+      "bm25_seconds": 0.0389
+    },
+    {
+      "test_id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "method": "dense",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.722,
+      "bm25_seconds": 0.0678
+    },
+    {
+      "test_id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "method": "bm25_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.722,
+      "bm25_seconds": 0.0678
+    },
+    {
+      "test_id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "method": "bm25_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.722,
+      "bm25_seconds": 0.0678
+    },
+    {
+      "test_id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "method": "rrf_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.722,
+      "bm25_seconds": 0.0678
+    },
+    {
+      "test_id": "T04",
+      "question": "What does the K30 designation suffix indicate for a bearing?",
+      "method": "rrf_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.722,
+      "bm25_seconds": 0.0678
+    },
+    {
+      "test_id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "method": "dense",
+      "rank": 5,
+      "recall_5": 1,
+      "mrr_10": 0.2,
+      "dense_seconds": 0.6215,
+      "bm25_seconds": 0.0822
+    },
+    {
+      "test_id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "method": "bm25_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.6215,
+      "bm25_seconds": 0.0822
+    },
+    {
+      "test_id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "method": "bm25_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.6215,
+      "bm25_seconds": 0.0822
+    },
+    {
+      "test_id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "method": "rrf_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.6215,
+      "bm25_seconds": 0.0822
+    },
+    {
+      "test_id": "T05",
+      "question": "What does the 2RS1 bearing designation suffix indicate?",
+      "method": "rrf_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.6215,
+      "bm25_seconds": 0.0822
+    },
+    {
+      "test_id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.5777,
+      "bm25_seconds": 0.0545
+    },
+    {
+      "test_id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.5777,
+      "bm25_seconds": 0.0545
+    },
+    {
+      "test_id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.5777,
+      "bm25_seconds": 0.0545
+    },
+    {
+      "test_id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.5777,
+      "bm25_seconds": 0.0545
+    },
+    {
+      "test_id": "T06",
+      "question": "What is the purpose of external dynamic seals in bearing arrangements?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.5777,
+      "bm25_seconds": 0.0545
+    },
+    {
+      "test_id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9958,
+      "bm25_seconds": 0.1045
+    },
+    {
+      "test_id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9958,
+      "bm25_seconds": 0.1045
+    },
+    {
+      "test_id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9958,
+      "bm25_seconds": 0.1045
+    },
+    {
+      "test_id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9958,
+      "bm25_seconds": 0.1045
+    },
+    {
+      "test_id": "T07",
+      "question": "How should rolling bearings be stored before mounting to prevent corrosion?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9958,
+      "bm25_seconds": 0.1045
+    },
+    {
+      "test_id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1072,
+      "bm25_seconds": 0.0546
+    },
+    {
+      "test_id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1072,
+      "bm25_seconds": 0.0546
+    },
+    {
+      "test_id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1072,
+      "bm25_seconds": 0.0546
+    },
+    {
+      "test_id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1072,
+      "bm25_seconds": 0.0546
+    },
+    {
+      "test_id": "T08",
+      "question": "What inventory rotation policy does SKF recommend for stored bearings and lubricants?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1072,
+      "bm25_seconds": 0.0546
+    },
+    {
+      "test_id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.6804,
+      "bm25_seconds": 0.102
+    },
+    {
+      "test_id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.6804,
+      "bm25_seconds": 0.102
+    },
+    {
+      "test_id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.6804,
+      "bm25_seconds": 0.102
+    },
+    {
+      "test_id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.6804,
+      "bm25_seconds": 0.102
+    },
+    {
+      "test_id": "T09",
+      "question": "What is the maximum recommended relative humidity for storage of elastomer seals?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.6804,
+      "bm25_seconds": 0.102
+    },
+    {
+      "test_id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1013,
+      "bm25_seconds": 0.0606
+    },
+    {
+      "test_id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1013,
+      "bm25_seconds": 0.0606
+    },
+    {
+      "test_id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1013,
+      "bm25_seconds": 0.0606
+    },
+    {
+      "test_id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1013,
+      "bm25_seconds": 0.0606
+    },
+    {
+      "test_id": "T10",
+      "question": "At what temperature should elastomer seals be stored?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.1013,
+      "bm25_seconds": 0.0606
+    },
+    {
+      "test_id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.574,
+      "bm25_seconds": 0.0826
+    },
+    {
+      "test_id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.574,
+      "bm25_seconds": 0.0826
+    },
+    {
+      "test_id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.574,
+      "bm25_seconds": 0.0826
+    },
+    {
+      "test_id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.574,
+      "bm25_seconds": 0.0826
+    },
+    {
+      "test_id": "T11",
+      "question": "How should oil drums be positioned during lubricant storage?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 1.574,
+      "bm25_seconds": 0.0826
+    },
+    {
+      "test_id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "method": "dense",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.9349,
+      "bm25_seconds": 0.0538
+    },
+    {
+      "test_id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "method": "bm25_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.9349,
+      "bm25_seconds": 0.0538
+    },
+    {
+      "test_id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "method": "bm25_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.9349,
+      "bm25_seconds": 0.0538
+    },
+    {
+      "test_id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "method": "rrf_original",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.9349,
+      "bm25_seconds": 0.0538
+    },
+    {
+      "test_id": "T12",
+      "question": "What does cloudy lubricating oil usually indicate?",
+      "method": "rrf_filtered",
+      "rank": null,
+      "recall_5": 0,
+      "mrr_10": 0.0,
+      "dense_seconds": 0.9349,
+      "bm25_seconds": 0.0538
+    },
+    {
+      "test_id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "method": "dense",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.9893,
+      "bm25_seconds": 0.0699
+    },
+    {
+      "test_id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "method": "bm25_original",
+      "rank": 2,
+      "recall_5": 1,
+      "mrr_10": 0.5,
+      "dense_seconds": 0.9893,
+      "bm25_seconds": 0.0699
+    },
+    {
+      "test_id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "method": "bm25_filtered",
+      "rank": 3,
+      "recall_5": 1,
+      "mrr_10": 0.3333333333333333,
+      "dense_seconds": 0.9893,
+      "bm25_seconds": 0.0699
+    },
+    {
+      "test_id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9893,
+      "bm25_seconds": 0.0699
+    },
+    {
+      "test_id": "T13",
+      "question": "What is the SKF grease low temperature limit LTL?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9893,
+      "bm25_seconds": 0.0699
+    },
+    {
+      "test_id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "method": "dense",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9483,
+      "bm25_seconds": 0.1043
+    },
+    {
+      "test_id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "method": "bm25_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9483,
+      "bm25_seconds": 0.1043
+    },
+    {
+      "test_id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "method": "bm25_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9483,
+      "bm25_seconds": 0.1043
+    },
+    {
+      "test_id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "method": "rrf_original",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9483,
+      "bm25_seconds": 0.1043
+    },
+    {
+      "test_id": "T14",
+      "question": "What happens to lubricant in total loss lubrication systems?",
+      "method": "rrf_filtered",
+      "rank": 1,
+      "recall_5": 1,
+      "mrr_10": 1.0,
+      "dense_seconds": 0.9483,
+      "bm25_seconds": 0.1043
+    }
+  ]
+}

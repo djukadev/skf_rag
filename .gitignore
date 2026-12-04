@@ -1,0 +1,13 @@
+# Local credentials and Python environments
+.env
+.env.*
+!.env.example
+**/.venv/
+**/venv/
+__pycache__/
+*.py[cod]
+
+# Local documents, database storage and runtime output
+app/dokumenti/
+docker/qdrant/qdrant_storage/
+app/logs/
