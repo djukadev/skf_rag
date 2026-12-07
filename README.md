@@ -46,13 +46,27 @@ Glavni projekat je `/home/milutindjukanovic/ai_projects/rag/skf`. Funkcionalnost
 Pokretanje iz glavnog foldera:
 
 ```bash
-app/.venv/bin/python app/skf_chat/server.py
+python3 app.py --start
+# Zaustavljanje:
+python3 app.py --stop
 ```
 
-Otvorite http://localhost:8766 . Port se može promeniti promenljivom `SKF_CHAT_PORT`. Server koristi aplikaciju iz svog roditeljskog foldera i kolekciju `skf_documents_v3`. Podrazumevan izbor u web interfejsu je DeepSeek; lokalni Qwen je dostupan u meniju. DeepSeek integracija je preneta, ali tajni ključ nije kopiran: za nju postavite `DEEPSEEK_API_KEY` u okruženju ili u lokalnom `app/.env`. Izbor DeepSeek šalje pitanje i odabrane izvode tom servisu; njegovo izvršavanje nije provereno tokom prenosa.
+Skripta upravlja serverom koji je sama pokrenula, a izlaz beleži u `app/logs/web-server.log`. Ako je server pokrenut direktno, zaustavite ga u tom terminalu. Skripta koristi Linux `/proc` za proveru identiteta procesa.
+
+Otvorite http://localhost:8766 . Port se može podesiti u `app/.env`, npr. `SKF_CHAT_PORT=8766`, uz restart servera. Promenljiva okruženja `SKF_CHAT_PORT` ima prednost nad `.env`; kada nijedna nije podešena koristi se 8766. Server koristi aplikaciju iz svog roditeljskog foldera i kolekciju `skf_documents_v3`. Podrazumevan izbor u web interfejsu je DeepSeek; lokalni Qwen je dostupan u meniju. DeepSeek integracija je preneta, ali tajni ključ nije kopiran: za nju postavite `DEEPSEEK_API_KEY` u okruženju ili u lokalnom `app/.env`. Izbor DeepSeek šalje pitanje i odabrane izvode tom servisu; njegovo izvršavanje nije provereno tokom prenosa.
 
 Pilot tabela je nezavisan od Qdranta: `app/skf_clearance_pilot.sqlite`, 120 zapisa, PDF strane 392 i 404, dve porodice i opseg 18 < d ≤ 200 mm. Primer pitanja: `zazor deep_groove_ball 30 mm C3`. Ovo nije opšta obrada svih PDF tabela. Strukturna provera ne potvrđuje tačnost pojedinačnih vrednosti prema PDF-u.
 
 ```bash
 app/.venv/bin/python app/skf_validate_clearance.py --db app/skf_clearance_pilot.sqlite
 ```
+
+### Prijava na web
+
+Web zahteva prijavu; lokalni podaci za prijavu čuvaju se kao hash u `app/.auth.json`, koji se ne šalje u Git. U novoj instalaciji podesite ih komandom:
+
+```bash
+app/.venv/bin/python app/skf_chat/set_password.py
+```
+
+Posle promene lozinke restartujte server da bi se postojeće sesije poništile. Sesije traju do osam sati i čuvaju se u memoriji, pa restart zahteva ponovnu prijavu. Server je namenjen lokalnom pristupu preko HTTP-a na `127.0.0.1`; za javno objavljivanje potrebni su HTTPS i dodatne zaštite.

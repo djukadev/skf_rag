@@ -28,6 +28,7 @@ form.addEventListener('submit', async event => {
   response.content.classList.add('loading');
   try {
     const res = await fetch('/api/chat', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({question, provider: provider.value})});
+    if (res.status === 401) { window.location.assign('/login'); return; }
     const data = await res.json();
     response.content.classList.remove('loading');
     if (typeof data.answer_html === 'string') { response.content.classList.add('markdown'); response.content.innerHTML = data.answer_html; }
@@ -42,3 +43,8 @@ input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey &&
 input.addEventListener('input', () => { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight,160) + 'px'; });
 document.querySelectorAll('.suggestions button').forEach(button => button.addEventListener('click', () => { input.value = button.dataset.question; form.requestSubmit(); }));
 document.querySelector('#new-chat').addEventListener('click', () => { if (busy) return; messages.replaceChildren(); welcome.hidden = false; input.value = ''; input.focus(); });
+
+document.querySelector('#logout').addEventListener('click', async () => {
+  try { await fetch('/api/logout', {method:'POST', headers:{'Content-Type':'application/json'}, body:'{}'}); window.location.assign('/login'); }
+  catch { alert('Could not sign out. Please try again.'); }
+});

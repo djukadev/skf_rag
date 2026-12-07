@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Lokalni web interfejs za postojeći SKF RAG."""
 import json
+import hashlib
+import hmac
+import secrets
+import time
+from http.cookies import SimpleCookie, CookieError
 import os
 from pathlib import Path
 import subprocess
@@ -12,20 +17,50 @@ from markdown_it import MarkdownIt
 ROOT = Path(__file__).resolve().parent
 APP = Path(os.environ.get('SKF_RAG_APP', str(ROOT.parent))).resolve()
 LOCK = threading.Lock()
+SESSION_LOCK = threading.Lock()
+SESSIONS = {}
+SESSION_TTL = 8 * 60 * 60
+AUTH_FILE = APP / ".auth.json"
 # Treat model output as untrusted text; raw HTML and images are disabled.
 MARKDOWN = MarkdownIt("commonmark", {"html": False, "breaks": True}).enable("table").disable("image")
+
+
+def get_port():
+    """Environment overrides app/.env; never execute the .env as code."""
+    value = os.environ.get('SKF_CHAT_PORT')
+    env_path = APP / '.env'
+    if value is None and env_path.is_file():
+        for line in env_path.read_text(encoding='utf-8').splitlines():
+            name, sep, candidate = line.strip().partition('=')
+            if sep and name.strip() == 'SKF_CHAT_PORT':
+                value = candidate.strip()
+                if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+                    value = value[1:-1]
+                break
+    if value is None:
+        return 8766
+    try:
+        port = int(value)
+    except ValueError:
+        raise ValueError('SKF_CHAT_PORT must be an integer between 1 and 65535') from None
+    if not 1 <= port <= 65535:
+        raise ValueError('SKF_CHAT_PORT must be an integer between 1 and 65535')
+    return port
+
 
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):
         pass
 
-    def send(self, code, body, content_type):
+    def send(self, code, body, content_type, headers=None):
         self.send_response(code)
         self.send_header('Content-Type', content_type)
         self.send_header('Content-Length', str(len(body)))
         self.send_header('Cache-Control', 'no-store')
         self.send_header('X-Content-Type-Options', 'nosniff')
         self.send_header('Content-Security-Policy', "default-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'")
+        for name, value in (headers or {}).items():
+            self.send_header(name, value)
         self.end_headers()
         self.wfile.write(body)
 
@@ -34,7 +69,32 @@ class Handler(BaseHTTPRequestHandler):
             data['answer_html'] = MARKDOWN.render(data['answer'])
         self.send(code, json.dumps(data, ensure_ascii=False).encode(), 'application/json; charset=utf-8')
 
+    def session_token(self):
+        cookie = SimpleCookie()
+        try:
+            cookie.load(self.headers.get('Cookie', ''))
+            token = cookie['skf_session'].value if 'skf_session' in cookie else ''
+        except CookieError:
+            return ''
+        with SESSION_LOCK:
+            expiry = SESSIONS.get(token, 0)
+            if expiry <= time.time():
+                SESSIONS.pop(token, None)
+                return ''
+        return token
+
     def do_GET(self):
+        path = urlsplit(self.path).path
+        if path == '/login.css':
+            self.send(200, (ROOT / 'login.css').read_bytes(), 'text/css; charset=utf-8'); return
+        if path == '/login.js':
+            self.send(200, (ROOT / 'login.js').read_bytes(), 'text/javascript; charset=utf-8'); return
+        if not self.session_token():
+            if path in ('/', '/login'):
+                self.send(200, (ROOT / 'login.html').read_bytes(), 'text/html; charset=utf-8'); return
+            self.send(401, b'Authentication required', 'text/plain'); return
+        if path == '/login':
+            self.send(303, b'', 'text/plain', {'Location': '/'}); return
         paths = {'/': ('index.html', 'text/html; charset=utf-8'), '/style.css': ('style.css', 'text/css; charset=utf-8'), '/app.js': ('app.js', 'text/javascript; charset=utf-8')}
         item = paths.get(urlsplit(self.path).path)
         if not item:
@@ -42,7 +102,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send(200, (ROOT / item[0]).read_bytes(), item[1])
 
     def do_POST(self):
-        if self.path != '/api/chat':
+        if self.path not in ('/api/chat', '/api/login', '/api/logout'):
             self.reply(404, {'error': 'Unknown endpoint.'}); return
         host = self.headers.get('Host', '')
         allowed = {f'127.0.0.1:{self.server.server_port}', f'localhost:{self.server.server_port}'}
@@ -51,6 +111,33 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(403, {'error': 'Request not allowed.'}); return
         if self.headers.get('Content-Type', '').split(';')[0].strip().lower() != 'application/json':
             self.reply(415, {'error': 'Invalid request format.'}); return
+        if self.path == '/api/logout':
+            token = self.session_token()
+            with SESSION_LOCK:
+                SESSIONS.pop(token, None)
+            self.send(200, b'{}', 'application/json', {'Set-Cookie': 'skf_session=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0'}); return
+        if self.path == '/api/chat' and not self.session_token():
+            self.reply(401, {'error': 'Please sign in.'}); return
+        if self.path == '/api/login':
+            try:
+                n = int(self.headers.get('Content-Length', '0'))
+                if not 0 < n <= 4096: raise ValueError()
+                data = json.loads(self.rfile.read(n))
+                username, password = data.get('username'), data.get('password')
+                if not isinstance(username, str) or not isinstance(password, str) or len(password) > 1024: raise ValueError()
+                auth = json.loads(AUTH_FILE.read_text(encoding='utf-8'))
+                hashed = hashlib.scrypt(password.encode(), salt=bytes.fromhex(auth['salt']), n=16384, r=8, p=1).hex()
+                valid = hmac.compare_digest(username, auth['username']) & hmac.compare_digest(hashed, auth['password_hash'])
+            except (ValueError, TypeError, KeyError, OSError, json.JSONDecodeError):
+                self.reply(401, {'error': 'Invalid username or password.'}); return
+            if not valid:
+                self.reply(401, {'error': 'Invalid username or password.'}); return
+            token = secrets.token_urlsafe(32)
+            with SESSION_LOCK:
+                now = time.time()
+                for old in [key for key, expiry in SESSIONS.items() if expiry <= now]: SESSIONS.pop(old, None)
+                SESSIONS[token] = now + SESSION_TTL
+            self.send(200, b'{}', 'application/json', {'Set-Cookie': f'skf_session={token}; Path=/; HttpOnly; SameSite=Strict; Max-Age={SESSION_TTL}'}); return
         try:
             n = int(self.headers.get('Content-Length', '0'))
             if not 0 < n <= 16384: raise ValueError()
@@ -112,7 +199,7 @@ class Handler(BaseHTTPRequestHandler):
             LOCK.release()
 
 if __name__ == '__main__':
-    port = int(os.environ.get('SKF_CHAT_PORT', '8766'))
+    port = get_port()
     server = ThreadingHTTPServer(('127.0.0.1', port), Handler)
     print(f'SKF chat: http://127.0.0.1:{port}', flush=True)
     try: server.serve_forever()

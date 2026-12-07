@@ -11,3 +11,6 @@ __pycache__/
 app/dokumenti/
 docker/qdrant/qdrant_storage/
 app/logs/
+
+# Local login credentials
+app/.auth.json
