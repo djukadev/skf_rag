@@ -8,3 +8,7 @@
 .message-text.loading::after{content:"";display:inline-block;width:12px;height:12px;margin-left:8px;vertical-align:-2px;border:2px solid #cbd9e6;border-top-color:#237bd2;border-radius:50%;animation:loading-spin .8s linear infinite}
 @keyframes loading-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.message-text.loading::after{animation:none}}
+
+/* Keep sign out immediately above the collection footer. */
+.sidebar #logout{margin-top:auto;margin-bottom:20px}
+.sidebar #logout + .side-bottom{margin-top:0}
