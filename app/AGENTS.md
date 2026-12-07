@@ -99,3 +99,7 @@ Evaluacioni skup u `evaluate.py` ima 14 uglavnom pozitivnih slučajeva iz jednog
 ### Web prijava
 
 Prijava se proverava pre pristupa chatu i `/api/chat`; `/api/login` i `/api/logout` upravljaju sesijom u memoriji. Lokalni hash i salt su u ignorisanom `app/.auth.json`; ne ispisivati ni komitovati podatke za prijavu. Za postavljanje ili promenu koristi `app/.venv/bin/python app/skf_chat/set_password.py`, pa restartuj server radi poništavanja sesija. Sesijski cookie je HttpOnly i SameSite=Strict; sesije ističu nakon osam sati i pri restartu. Ovo je lokalni HTTP server, nije gotov sistem za javno izlaganje.
+
+### PDF linkovi uz citate
+
+Web povezuje oznake `[S1]` itd. sa `/api/document?file=...#page=N` koristeći mapiranje iz ispisane legende izvora. Endpoint zahteva sesiju, služi samo PDF fajlove direktno iz `app/dokumenti` i podržava HTTP Range za PDF preglednike. Ne dozvoljavati proizvoljne putanje ni symlinkove. Stranica u legendi pripada centralnom pronađenom segmentu; kontekst može sadržati i susedne stranice, pa nije dokaz da je svaka tvrdnja baš na toj stranici. Izvorni PDF-ovi nisu deo Git repozitorijuma i moraju lokalno postojati pod istim imenom.

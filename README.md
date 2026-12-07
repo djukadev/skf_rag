@@ -70,3 +70,5 @@ app/.venv/bin/python app/skf_chat/set_password.py
 ```
 
 Posle promene lozinke restartujte server da bi se postojeće sesije poništile. Sesije traju do osam sati i čuvaju se u memoriji, pa restart zahteva ponovnu prijavu. Server je namenjen lokalnom pristupu preko HTTP-a na `127.0.0.1`; za javno objavljivanje potrebni su HTTPS i dodatne zaštite.
+
+Citati poput `[S1]` u web odgovoru otvaraju odgovarajući PDF u novom tabu, na stranici navedenoj u legendi. Potrebno je da originalni PDF bude u `app/dokumenti/` pod istim imenom i da je korisnik prijavljen. Izvod može uključivati susedne stranice, pa sadržaj izvora treba proveriti.

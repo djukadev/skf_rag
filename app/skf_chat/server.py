@@ -5,13 +5,14 @@ import hashlib
 import hmac
 import secrets
 import time
+import re
 from http.cookies import SimpleCookie, CookieError
 import os
 from pathlib import Path
 import subprocess
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
@@ -95,11 +96,60 @@ class Handler(BaseHTTPRequestHandler):
             self.send(401, b'Authentication required', 'text/plain'); return
         if path == '/login':
             self.send(303, b'', 'text/plain', {'Location': '/'}); return
+        if path == '/api/document':
+            self.serve_document(); return
         paths = {'/': ('index.html', 'text/html; charset=utf-8'), '/style.css': ('style.css', 'text/css; charset=utf-8'), '/app.js': ('app.js', 'text/javascript; charset=utf-8')}
         item = paths.get(urlsplit(self.path).path)
         if not item:
             self.send(404, b'Not found', 'text/plain'); return
         self.send(200, (ROOT / item[0]).read_bytes(), item[1])
+
+    def serve_document(self):
+        """Serve only a named PDF directly in the local document directory."""
+        values = parse_qs(urlsplit(self.path).query).get('file', [])
+        if len(values) != 1 or Path(values[0]).name != values[0] or not values[0].lower().endswith('.pdf'):
+            self.send(404, b'Document not found', 'text/plain'); return
+        directory = (APP / 'dokumenti').resolve()
+        path = directory / values[0]
+        if path.is_symlink() or not path.is_file() or path.resolve().parent != directory:
+            self.send(404, b'Document not found', 'text/plain'); return
+        try:
+            with path.open('rb') as pdf:
+                size = os.fstat(pdf.fileno()).st_size
+                start, end = 0, size - 1
+                header = self.headers.get('Range')
+                if header:
+                    match = re.fullmatch(r'bytes=(\d*)-(\d*)', header.strip())
+                    if not match or not (match.group(1) or match.group(2)) or size == 0:
+                        self.send(416, b'', 'text/plain', {'Content-Range': f'bytes */{size}'}); return
+                    first, last = match.groups()
+                    if first:
+                        start = int(first)
+                        end = min(int(last), end) if last else end
+                    else:
+                        length = int(last)
+                        start = max(0, size - length) if length else size
+                    if start >= size or start > end:
+                        self.send(416, b'', 'text/plain', {'Content-Range': f'bytes */{size}'}); return
+                self.send_response(206 if header else 200)
+                self.send_header('Content-Type', 'application/pdf')
+                self.send_header('Content-Disposition', 'inline')
+                self.send_header('Content-Length', str(max(0, end - start + 1)))
+                self.send_header('Accept-Ranges', 'bytes')
+                self.send_header('Cache-Control', 'private, no-store')
+                self.send_header('X-Content-Type-Options', 'nosniff')
+                if header:
+                    self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
+                self.end_headers()
+                pdf.seek(start)
+                remaining = max(0, end - start + 1)
+                while remaining:
+                    chunk = pdf.read(min(65536, remaining))
+                    if not chunk: break
+                    self.wfile.write(chunk)
+                    remaining -= len(chunk)
+        except (OSError, BrokenPipeError, ConnectionResetError):
+            return
 
     def do_POST(self):
         if self.path not in ('/api/chat', '/api/login', '/api/logout'):
